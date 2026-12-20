@@ -1,0 +1,72 @@
+[
+ {
+  "id": "img-s01-3d",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, rich colors. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s02-anime",
+  "prompt": "Still frame from a hand-drawn 2D Japanese anime film, clean ink line art, flat cel colors on the characters, lush hand-painted background with soft clouds. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s03-watercolor",
+  "prompt": "Loose watercolor painting on textured paper, soft bleeding washes of color, visible paper grain, white paper showing through, delicate pencil under-drawing. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s04-clay",
+  "prompt": "Still from a claymation stop-motion film, every person, goat and house sculpted from plasticine clay with visible thumbprints and tool marks, miniature set, soft studio lighting. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s05-paper",
+  "prompt": "Layered paper cut-out animation, every element cut from colored craft paper and card, flat layers with small drop shadows between them, visible paper fibres and torn edges. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s06-pixel",
+  "prompt": "16-bit retro video game pixel art scene, chunky square pixels, limited color palette, crisp pixel edges, side-on view. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s07-comic",
+  "prompt": "Comic book illustration with bold black ink outlines, hard cel shading, halftone dot texture, punchy saturated colors. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s08-lowpoly",
+  "prompt": "Low-poly 3D render, everything built from flat-shaded triangular facets, simple geometric shapes, clean pastel gradient sky, minimalist. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s09-felt",
+  "prompt": "Still from a stop-motion film made of needle-felted wool and stitched fabric, fuzzy wool textures, puppets with button-like eyes, miniature handmade set. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ },
+ {
+  "id": "img-s10-truckart",
+  "prompt": "Painted in the style of traditional Pakistani truck art, bright folk colors, decorative floral borders, ornate patterns, glossy enamel paint, flat bold shapes. A young Pakistani man in a plain white shalwar kameez with a brown shawl over his shoulder walks down a narrow dusty village lane between mud-brick houses at sunset, a wooden charpai leaning on a wall, two goats by a doorway, warm orange and pink sky, wide shot. Widescreen 16:9 composition, no text, no letters.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "11"
+ }
+]

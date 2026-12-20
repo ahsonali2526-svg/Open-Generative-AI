@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s01-3d",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact 3D animated feature film look, stylized rounded characters, soft global illumination. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s01-3d.jpg",
+  "check": false
+ },
+ {
+  "id": "s02-anime",
+  "prompt": "One single continuous shot, no cuts. 2D anime film animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact hand-drawn 2D anime look, clean line art, flat cel shading, painted background. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s02-anime.jpg",
+  "check": false
+ },
+ {
+  "id": "s03-watercolor",
+  "prompt": "One single continuous shot, no cuts. Watercolor painting animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact watercolor painting look, soft bleeding washes, visible paper texture. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s03-watercolor.jpg",
+  "check": false
+ },
+ {
+  "id": "s04-clay",
+  "prompt": "One single continuous shot, no cuts. Claymation animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact claymation look, plasticine figures with thumbprints, miniature set. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s04-clay.jpg",
+  "check": false
+ },
+ {
+  "id": "s05-paper",
+  "prompt": "One single continuous shot, no cuts. Paper cut-out animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact layered paper cut-out look, flat craft paper layers with drop shadows. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s05-paper.jpg",
+  "check": false
+ },
+ {
+  "id": "s06-pixel",
+  "prompt": "One single continuous shot, no cuts. Pixel art animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact 16-bit pixel art look, chunky square pixels, limited palette. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s06-pixel.jpg",
+  "check": false
+ },
+ {
+  "id": "s07-comic",
+  "prompt": "One single continuous shot, no cuts. Comic book cel-shaded animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact comic book look, bold black outlines, hard cel shading, halftone dots. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s07-comic.jpg",
+  "check": false
+ },
+ {
+  "id": "s08-lowpoly",
+  "prompt": "One single continuous shot, no cuts. Low-poly 3D animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact low-poly 3D look, flat-shaded triangle facets. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s08-lowpoly.jpg",
+  "check": false
+ },
+ {
+  "id": "s09-felt",
+  "prompt": "One single continuous shot, no cuts. Felt stop-motion animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact needle-felted wool and fabric stop-motion look, fuzzy textures. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s09-felt.jpg",
+  "check": false
+ },
+ {
+  "id": "s10-truckart",
+  "prompt": "One single continuous shot, no cuts. Pakistani truck art animation. The young man walks slowly toward the camera along the village lane, his shawl moving in the breeze, a goat lifts its head, the camera slowly dollies back. The whole clip keeps the exact Pakistani truck art painting look, bright folk colors, ornate patterns. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s10-truckart.jpg",
+  "check": false
+ }
+]
