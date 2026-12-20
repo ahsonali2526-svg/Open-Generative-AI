@@ -16,6 +16,11 @@ video for you to download.
 
 GitHub hides the secret from everyone, including the workflow's logs.
 
+**Want to test for free first?** Muapi's docs say you can create a "Sandbox (Testing)"
+key in your dashboard. It costs nothing and returns mock data instead of a real video.
+Save that as `MUAPI_API_KEY`, press the button once to check everything works, then
+update the secret with your real key.
+
 ## Step 2: make a video
 
 1. Open the **Actions** tab, then **Make a video** on the left.
