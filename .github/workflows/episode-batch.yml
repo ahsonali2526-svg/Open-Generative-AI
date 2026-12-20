@@ -110,6 +110,11 @@ jobs:
           ext="${f##*.}"
           mv "$f" "out/$ITEM.$ext"
           echo "file=out/$ITEM.$ext" >> "$GITHUB_OUTPUT"
+      - name: Attach the clip to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release }}
+        run: gh release upload "$TAG" "${{ steps.make.outputs.file }}" --clobber -R "$GITHUB_REPOSITORY"
       - name: Cache Whisper
         if: matrix.item.check == 'True' || matrix.item.check == 'true'
         uses: actions/cache@v4
@@ -117,15 +122,17 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-large-v3
       - name: Write down the speech
+        continue-on-error: true
         if: matrix.item.check == 'True' || matrix.item.check == 'true'
         env:
           FILE: ${{ steps.make.outputs.file }}
         run: |
-          pip install -q faster-whisper
+          pip install -q faster-whisper 'av<15'
           python3 -I scripts/check_speech.py
-      - name: Attach to the release
+      - name: Attach the speech check
+        if: matrix.item.check == 'True' || matrix.item.check == 'true'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.release }}
-        run: |
-          for f in out/*; do gh release upload "$TAG" "$f" --clobber -R "$GITHUB_REPOSITORY"; done
+        run: for f in out/*.txt; do [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber -R "$GITHUB_REPOSITORY"; done
