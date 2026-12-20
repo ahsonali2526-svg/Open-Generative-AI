@@ -5,7 +5,7 @@ RAW = "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj
 STYLE = "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed."
 VERT = "Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles."
 PROPSTYLE = "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed."
-CLIPSTYLE = "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting."
+CLIPSTYLE = "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. No subtitles, no captions, no text or letters on screen."
 VOICE = {
  "bashir": "in a deep, warm, amused Pakistani uncle's voice",
  "pappu": "in an excited, high-pitched 11-year-old Pakistani boy's voice",
