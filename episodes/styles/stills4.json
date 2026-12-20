@@ -1,0 +1,16 @@
+[
+ {
+  "id": "img-s03-watercolor-v6",
+  "prompt": "Watercolor painting. Loose wet-on-wet watercolor illustration on rough cold-press paper, soft bleeding color washes, pigment blooms, visible brush strokes, the painting fills the whole frame. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Traditional watercolor art. No signature, no writing, no text anywhere.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "8"
+ },
+ {
+  "id": "img-s03-watercolor-v7",
+  "prompt": "Watercolor painting. Loose wet-on-wet watercolor illustration on rough cold-press paper, soft bleeding color washes, pigment blooms, visible brush strokes, the painting fills the whole frame. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Traditional watercolor art. No signature, no writing, no text anywhere.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "64"
+ }
+]

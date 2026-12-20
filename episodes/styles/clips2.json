@@ -1,0 +1,20 @@
+[
+ {
+  "id": "s02-anime-b",
+  "prompt": "One single continuous shot, no cuts. 2D anime film animation. The young man walks forward with clear steady steps toward the camera along the village lane, his arms swinging, and gets closer, his shawl moving in the breeze, a goat lifts its head, the camera stays still. The whole clip keeps the exact hand-drawn 2D anime look, clean line art, flat cel shading, painted background. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "7",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s02-anime.jpg",
+  "check": false
+ },
+ {
+  "id": "s02-anime-c",
+  "prompt": "One single continuous shot, no cuts. 2D anime film animation. The young man walks forward with clear steady steps toward the camera along the village lane, his arms swinging, and gets closer, his shawl moving in the breeze, a goat lifts its head, the camera stays still. The whole clip keeps the exact hand-drawn 2D anime look, clean line art, flat cel shading, painted background. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "33",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s02-anime.jpg",
+  "check": false
+ }
+]
