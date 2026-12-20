@@ -2,11 +2,12 @@
 import os
 import subprocess
 
+import imageio_ffmpeg
 import numpy as np
 from faster_whisper import WhisperModel
 
 path = os.environ["FILE"]
-raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+raw = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                      check=True, capture_output=True).stdout
 audio = np.frombuffer(raw, dtype=np.float32)
 model = WhisperModel("large-v3", device="cpu", compute_type="int8")

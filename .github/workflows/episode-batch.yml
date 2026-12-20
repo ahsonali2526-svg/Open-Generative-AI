@@ -140,7 +140,7 @@ jobs:
         env:
           FILE: ${{ steps.make.outputs.file }}
         run: |
-          pip install -q faster-whisper
+          pip install -q faster-whisper imageio-ffmpeg
           python3 -I scripts/check_speech.py
       - name: Attach the speech check
         if: matrix.item.check == 'True' || matrix.item.check == 'true'
