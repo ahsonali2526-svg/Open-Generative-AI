@@ -152,7 +152,10 @@ def main():
         ext = os.path.splitext(IMAGE_URL.split("?")[0])[1].lower()
         if ext not in (".png", ".jpg", ".jpeg", ".webp"):
             ext = ".png"
-        IMAGE_PATH = os.path.abspath(f"input-image{ext}")
+        # A unique name: some Spaces keep uploads by file name, so two visitors at once
+        # sending "input-image.png" can get each other's picture.
+        tag = (os.environ.get("ITEM") or "image") + "-" + os.urandom(6).hex()
+        IMAGE_PATH = os.path.abspath(f"input-{tag}{ext}")
         req = urllib.request.Request(IMAGE_URL, headers={"User-Agent": "free-video-workflow"})
         with urllib.request.urlopen(req, timeout=60) as r, open(IMAGE_PATH, "wb") as f:
             f.write(r.read(20_000_000))
