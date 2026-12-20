@@ -4,7 +4,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow crane down from the stormy sky to the dark unfinished concrete building, rain pouring, a lightning flash. Nobody speaks. Sound: Heavy rain and rolling thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-building.jpg",
   "check": false
  },
@@ -13,7 +13,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The brass plumb bob swings slowly on its string, raindrops bouncing off it. Nobody speaks. Sound: Heavy rain, wind. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-plumb.jpg",
   "check": false
  },
@@ -22,7 +22,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow push-in on the concrete footings as rainwater rushes into the puddles. Nobody speaks. Sound: Rain splashing. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-footing.jpg",
   "check": false
  },
@@ -31,7 +31,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The soaked young man walks slowly towards the police station door, the tube light flickers. Nobody speaks. Sound: Rain, distant thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-station-ext.jpg",
   "check": false
  },
@@ -40,7 +40,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow push-in across the dim police station towards the counter, water drips from the young man, the constable looks up. Nobody speaks. Sound: Rain on the roof, a ceiling fan. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-station-int.jpg",
   "check": false
  },
@@ -49,7 +49,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Close-up, slow push-in, he tries hard to speak, lips trembling, and stops, unable to finish. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"M... m... mere... mere abba ko...\" Sound: Rain outside. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-station.jpg",
   "check": true
  },
@@ -58,7 +58,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He leans back and laughs at the young man off camera. He says in Urdu, clearly, in a loud, rough, mocking man's voice: \"Abe pehle bolna to seekh le!\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "88",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-havaldar.jpg",
   "check": true
  },
@@ -67,7 +67,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The two constables laugh loudly and slap their knees. Nobody speaks. Sound: Loud laughter of men, rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-laugh.jpg",
   "check": false
  },
@@ -76,7 +76,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. His trembling hand squeezes the folded paper tighter, water drips from his fingers. Nobody speaks. Sound: Rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-hand.jpg",
   "check": false
  },
@@ -85,7 +85,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Very slow push-in on his eyes, a tear runs down with the rainwater, his jaw tightens with resolve, he does not speak. Nobody speaks. Sound: Rain, distant laughter. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-station.jpg",
   "check": false
  },
@@ -94,7 +94,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow pan across the village in the golden morning haze, smoke rising, a buffalo walks past. Nobody speaks. Sound: Birds, a rooster, a distant cow. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-village.jpg",
   "check": false
  },
@@ -103,7 +103,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He holds up the brass plumb bob and speaks kindly to his son off camera. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Dekh puttar, yeh sahol hai. Peetal ka lattu, aur ek dhaaga.\" Sound: Birds, morning breeze. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-wall.jpg",
   "check": true
  },
@@ -112,7 +112,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He hangs the plumb bob beside the wall and explains with his hand. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Deewar seedhi ho to dhaaga deewar ko choomta hai. Aur agar deewar jhuki ho...\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-wall.jpg",
   "check": true
  },
@@ -121,7 +121,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The plumb bob string swings gently and settles against the bricks. Nobody speaks. Sound: Birds, breeze. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-string.jpg",
   "check": false
  },
@@ -130,7 +130,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He looks closely at the wall, then answers slowly. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"T... to dhaaga door ho jata hai.\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-wall.jpg",
   "check": true
  },
@@ -139,7 +139,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He smiles proudly at his son off camera and speaks. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Shabash. Yaad rakhna, aadmi jhoot bol sakta hai, thekedar jhoot bol sakta hai...\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-wall.jpg",
   "check": true
  },
@@ -148,7 +148,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He taps the plumb bob gently and says firmly. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Sahol kabhi jhoot nahin bolta.\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-wall.jpg",
   "check": true
  },
@@ -157,7 +157,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He smiles softly and nods, he does not speak. Nobody speaks. Sound: Birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-wall.jpg",
   "check": false
  },
@@ -166,7 +166,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The woman works the hand sewing machine, the needle runs, a goat bleats in the yard. Nobody speaks. Sound: Clatter of a hand sewing machine, birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-veranda.jpg",
   "check": false
  },
@@ -175,7 +175,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. She looks up from her book and speaks happily to her brother off camera. She says in Urdu, clearly, in an excited, bright teenage girl's voice: \"Bhai! Master ji kehte hain matric mein top karoon to shehar ke college mein dakhla ho jayega!\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "44",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-sughra.jpg",
   "check": true
  },
@@ -184,7 +184,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. She keeps sewing, then looks up and speaks without smiling. She says in Urdu, clearly, in a tired, soft middle-aged Pakistani woman's voice: \"Pehle sahukar ka qarz utar jaye, phir college ka sochenge.\" Sound: Sewing machine clatter. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "33",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-amma.jpg",
   "check": true
  },
@@ -193,7 +193,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Her smile fades and she looks down at her book quietly. Nobody speaks. Sound: Sewing machine in the distance. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "3",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-sughra.jpg",
   "check": false
  },
@@ -202,7 +202,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He counts the brick stacks, moving his pencil, frowning. He says in Urdu, clearly, in a thin, nasal old man's voice: \"Saat qataarein... har qataar mein... thehro, ginta hoon...\" Sound: Birds, distant village sounds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "55",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-munshi.jpg",
   "check": true
  },
@@ -211,7 +211,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He glances at the stack of bricks off camera and says quietly. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"S... solah sau assi.\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-wall.jpg",
   "check": true
  },
@@ -220,7 +220,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He counts on silently with his pencil, then stops and slowly looks up in surprise, adjusting his spectacles. Nobody speaks. Sound: Birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-munshi.jpg",
   "check": false
  },
@@ -229,7 +229,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The boys point and jeer at someone off camera. They says in Urdu, clearly, in several teenage boys' voices, jeering: \"Hakla! Hakla! Zara solah sau assi phir se bol ke dikha!\" Sound: Boys laughing. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "12",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-boys.jpg",
   "check": true
  },
@@ -238,7 +238,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He walks slowly towards the camera with his head down, the camera tracks backward. Nobody speaks. Sound: Distant boys laughing, birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-walk.jpg",
   "check": false
  },
@@ -247,7 +247,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow push-in on his sharp eyes as they move carefully across the bricks, he does not speak. Nobody speaks. Sound: Birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-wall.jpg",
   "check": false
  },
@@ -256,7 +256,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The old hands tie a firm knot in the cloth bundle of tools. Nobody speaks. Sound: Birds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-bundle.jpg",
   "check": false
  },
@@ -265,7 +265,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He speaks seriously to his son off camera. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Shehar mein Seth Jahangir ka plaza ban raha hai. Teesri manzil ki chhat parson se pehle daalni hai.\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-home.jpg",
   "check": true
  },
@@ -274,7 +274,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He lifts the bundle onto his shoulder and smiles at his son. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Aaj tu bhi saath chal. Dihari milegi, aur kuch seekhega bhi.\" Sound: Birds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-home.jpg",
   "check": true
  },
@@ -283,7 +283,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow crane up the tall concrete frame of the building site, workers moving, dust in the sun. Nobody speaks. Sound: Construction noise, a cement mixer, hammering. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-site.jpg",
   "check": false
  },
@@ -292,7 +292,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Labourers walk past carrying cement bags, the mixer turns. Nobody speaks. Sound: Cement mixer, shouting workers. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-workers.jpg",
   "check": false
  },
@@ -301,7 +301,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The palm slides slowly along the concrete and stops on the hairline crack. Nobody speaks. Sound: Construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-crack.jpg",
   "check": false
  },
@@ -310,7 +310,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He turns towards his father off camera, worried, and points at the column. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"Ab... abba... yeh... y-yeh daraar...\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-site.jpg",
   "check": true
  },
@@ -319,7 +319,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He shouts angrily at the young man off camera and points away. He says in Urdu, clearly, in a frightened, hushed man's voice, whispering: \"Oye! Tu engineer laga hai yahan? Cement ki boriyan utha, chal!\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "99",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-rafique-site.jpg",
   "check": true
  },
@@ -328,7 +328,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The plumb bob settles on its string a hand's width away from the leaning column. Nobody speaks. Sound: Construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-gap.jpg",
   "check": false
  },
@@ -337,7 +337,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He looks up at the column and says quietly, shocked. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Do inch ka jhukaao... aur oopar chhat daalni hai?\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-column.jpg",
   "check": true
  },
@@ -346,7 +346,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He steps out of the Land Cruiser and slams the door, dust swirling, he walks towards the camera. Nobody speaks. Sound: Car door slam, construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-cruiser.jpg",
   "check": false
  },
@@ -355,7 +355,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He turns to the young boss off camera and speaks respectfully but urgently. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Chhote sahab, yeh sutoon terha hai. Masale mein cement bhi kam daal rahe hain.\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-column.jpg",
   "check": true
  },
@@ -364,7 +364,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He laughs and points mockingly at the plumb bob off camera. He says in Urdu, clearly, in a confident, smug, mocking young man's voice: \"Rahmat chacha, tumhara yeh lattu meri degree se bara ho gaya hai?\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "66",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-faraz.jpg",
   "check": true
  },
@@ -373,7 +373,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He puts on his sunglasses and says coldly, turning away. He says in Urdu, clearly, in a confident, smug, mocking young man's voice: \"Daalo chhat. Time par.\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "66",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-faraz.jpg",
   "check": true
  },
@@ -382,7 +382,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He lowers his eyes, humiliated, and slowly winds the plumb bob string around his fingers, he does not speak. Nobody speaks. Sound: Construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-column.jpg",
   "check": false
  },
@@ -391,7 +391,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He watches his father with anger and pain, he does not speak. Nobody speaks. Sound: Construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-site.jpg",
   "check": false
  },
@@ -400,7 +400,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The pencil writes numbers carefully on the cement-bag paper. Nobody speaks. Sound: Construction noise in the distance. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-write.jpg",
   "check": false
  },
@@ -409,7 +409,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He folds the paper and presses it into his son's hand off camera, speaking quietly. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Yeh sambhaal ke rakhna. Is mein likha hai aaj kitna cement, kitni ret pari.\" Sound: Distant construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-column.jpg",
   "check": true
  },
@@ -418,7 +418,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He looks into his son's eyes off camera and speaks softly and seriously. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Agar kabhi kuch ho jaye, to yeh bolega. Tu na bol sake, to bhi yeh bolega.\" Sound: Distant construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-column.jpg",
   "check": true
  },
@@ -427,7 +427,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He looks down at the folded paper in his hand and nods slowly, he does not speak. Nobody speaks. Sound: Distant construction noise. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-site.jpg",
   "check": false
  },
@@ -436,7 +436,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow push-in on the labourers working on the scaffolding against the orange sky, the wind rises. Nobody speaks. Sound: Wind, distant hammering. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-scaffold.jpg",
   "check": false
  },
@@ -445,7 +445,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He walks with the cement bag, stops and looks up at the building. Nobody speaks. Sound: Wind. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-dusk.jpg",
   "check": false
  },
@@ -454,7 +454,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The wooden plank cracks and splits apart. Nobody speaks. Sound: A loud wooden crack. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "3",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-plank.jpg",
   "check": false
  },
@@ -463,7 +463,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. His face freezes in horror as dust falls on him from above. Nobody speaks. Sound: Wind, falling dust. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-dusk.jpg",
   "check": false
  },
@@ -472,7 +472,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The broken plank swings empty in the wind against the orange sky. Nobody speaks. Sound: Creaking wood, wind. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-swing.jpg",
   "check": false
  },
@@ -481,7 +481,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. In slow motion the brass plumb bob drops into the dust and bounces once, dust rises. Nobody speaks. Sound: A soft thud, then silence. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-bob.jpg",
   "check": false
  },
@@ -490,7 +490,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He drops the cement bag and screams with all his strength, looking up. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"A... Abba!\" Sound: Wind. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-dusk.jpg",
   "check": true
  },
@@ -499,7 +499,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He runs down the hospital corridor in panic, the lights flicker. Nobody speaks. Sound: Footsteps, flickering lights buzzing. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-corridor.jpg",
   "check": false
  },
@@ -508,7 +508,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He whispers weakly, struggling to breathe. He says in Urdu, clearly, in a warm, deep, slightly hoarse old Pakistani man's voice: \"Ilyas... sahol... sach... bol dena... puttar.\" Sound: Slow heart monitor beeps. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "22",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-father-bed.jpg",
   "check": true
  },
@@ -517,7 +517,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He grips his father's hand and cries silently. Nobody speaks. Sound: Slow heart monitor beeps. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-bed.jpg",
   "check": false
  },
@@ -526,7 +526,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The green line on the monitor stays flat. Nobody speaks. Sound: A long continuous flat-line beep. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-monitor.jpg",
   "check": false
  },
@@ -535,7 +535,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He sits motionless on the bench, turning the brass plumb bob in his fingers, the light flickers. Nobody speaks. Sound: Hospital hum. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-d-bench.jpg",
   "check": false
  },
@@ -544,7 +544,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The white Land Cruiser rolls slowly down the dusty lane, children step aside. Nobody speaks. Sound: Car engine, village sounds. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-t-lane.jpg",
   "check": false
  },
@@ -553,7 +553,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He holds out the envelope and speaks with false sympathy. He says in Urdu, clearly, in a deep, smooth, calm older man's voice: \"Behen ji, bohat afsos hua. Haadsay to hote rehte hain.\" Sound: Village sounds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "77",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-seth.jpg",
   "check": true
  },
@@ -562,7 +562,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He pushes the envelope forward. He says in Urdu, clearly, in a deep, smooth, calm older man's voice: \"Yeh rakh lein, bachon ke kaam aayenge.\" Sound: Village sounds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "77",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-seth.jpg",
   "check": true
  },
@@ -571,7 +571,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. She looks at the envelope, slowly lifts her hand towards it, then stops. Nobody speaks. Sound: Silence, a distant bird. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-amma-door.jpg",
   "check": false
  },
@@ -580,7 +580,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He steps forward and speaks with great effort. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"Y... yeh... haadsa... n... nahin tha.\" Sound: Silence. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-home.jpg",
   "check": true
  },
@@ -589,7 +589,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He smiles and puts his hand on the young man's shoulder off camera. He says in Urdu, clearly, in a deep, smooth, calm older man's voice: \"Beta, jo baat poori bol na sako, woh shuru hi na kiya karo.\" Sound: Village sounds. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "77",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-seth.jpg",
   "check": true
  },
@@ -598,7 +598,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He stares back, eyes burning, fists clenched, he does not speak. Nobody speaks. Sound: Silence. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-home.jpg",
   "check": false
  },
@@ -607,7 +607,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He signs the paper with the gold pen and slides it across the counter. Nobody speaks. Sound: Rain on the roof, a ceiling fan. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-faraz-station.jpg",
   "check": false
  },
@@ -616,7 +616,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He taps the signed paper and speaks with authority. He says in Urdu, clearly, in a loud, rough, mocking man's voice: \"Sahab ne bayan de diya hai. Mazdoor ne hifazati rassi nahin baandhi thi. Usi ki ghalti.\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "7",
   "seed": "88",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-havaldar.jpg",
   "check": true
  },
@@ -625,7 +625,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He holds up the folded paper and struggles to speak. He says in Urdu, clearly, in a soft, gentle young Pakistani man's voice that stammers: \"M... mere paas... s... saboot...\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "11",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-station.jpg",
   "check": true
  },
@@ -634,7 +634,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He laughs and says mockingly. He says in Urdu, clearly, in a loud, rough, mocking man's voice: \"Jo bol hi nahin sakta, woh gawahi kya dega?\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "88",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-havaldar.jpg",
   "check": true
  },
@@ -643,7 +643,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He looks away, avoiding eye contact, uneasy. Nobody speaks. Sound: Laughter of men, rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-faraz-station.jpg",
   "check": false
  },
@@ -652,7 +652,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He walks slowly into the pouring rain, clutching his chest, the camera stays still. Nobody speaks. Sound: Heavy rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-f-alone.jpg",
   "check": false
  },
@@ -661,7 +661,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The frightened man steps out of the darkness under the tin shed, looking over his shoulder. Nobody speaks. Sound: Heavy rain on the tin roof. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-f-shed-wide.jpg",
   "check": false
  },
@@ -670,7 +670,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He leans close and whispers urgently. He says in Urdu, clearly, in a frightened, hushed man's voice, whispering: \"Ilyas... sun. Tumhara baap akela nahin gira tha.\" Sound: Heavy rain on the tin roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "99",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-rafique-shed.jpg",
   "check": true
  },
@@ -679,7 +679,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He glances over his shoulder in fear and whispers. He says in Urdu, clearly, in a frightened, hushed man's voice, whispering: \"Us shaam... oopar koi aur bhi tha.\" Sound: Heavy rain on the tin roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "99",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-rafique-shed.jpg",
   "check": true
  },
@@ -688,7 +688,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. His eyes widen in shock, rain running down his face, he does not speak. Nobody speaks. Sound: Heavy rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-ilyas-rain.jpg",
   "check": false
  },
@@ -697,7 +697,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Car headlights sweep across the empty shed, the man is gone. Nobody speaks. Sound: Car engine, heavy rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "4",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-f-headlights.jpg",
   "check": false
  },
@@ -706,7 +706,7 @@
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He stands alone in the pouring rain, the camera slowly pulls back. Nobody speaks. Sound: Heavy rain, thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
   "seed": "5",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-f-alone.jpg",
   "check": false
  },
@@ -715,7 +715,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Kehte hain, imaarat eent se khari hoti hai. Ghalat kehte hain.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "6",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -724,7 +724,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Imaarat neev se khari hoti hai. Aur neev... kabhi nazar nahin aati.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "7",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -733,7 +733,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Ilyas ki zabaan atakti thi.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "4",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -742,7 +742,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Lekin us raat woh jo kehna chahta tha, us mein ek lafz bhi jhoota nahin tha.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "7",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -751,7 +751,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Gaon walon ko Ilyas ki atakti zabaan dikhai deti thi.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "5",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -760,7 +760,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Kisi ne kabhi woh nahin dekha, jo Ilyas ki aankhein dekh leti thien.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "6",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -769,7 +769,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Jahangir Heights. Nau manzilein. Shehar ka sab se ooncha khwab.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "7",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -778,7 +778,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Aur us khwab ki neev mein, mazdooron ka paseena.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "5",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -787,7 +787,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Shaam dhali to hawa badal gayi. Aur phir, ek awaaz aayi. Lakri ke tootne ki.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "8",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -796,7 +796,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Us raat Ilyas ne apne baap ko kho diya. Aur apni awaaz ko, ek waada de diya.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "8",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -805,7 +805,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Us raat Ilyas ne pehli baar samjha. Is duniya mein sach kaafi nahin. Sach ko kehne wala bhi chahiye.\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "9",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  },
@@ -814,7 +814,7 @@
   "prompt": "One single continuous shot with no cuts. The old storyteller looks into the camera and speaks slowly, with feeling. He says in Urdu, slowly and clearly, in a calm, deep, warm mature male narrator's voice: \"Kaun tha oopar? Aur Rafique, itna dara hua kyun tha?\" Sound: a quiet room. No music. Natural lip movement matching the words. Photorealistic, cinematic.",
   "seconds": "6",
   "seed": "100",
-  "size": "1536x864",
+  "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-narrator.jpg",
   "check": true
  }
