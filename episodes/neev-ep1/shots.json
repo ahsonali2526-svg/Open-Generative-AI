@@ -657,15 +657,6 @@
   "check": false
  },
  {
-  "id": "p07",
-  "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He pushes the wet paper inside his kameez to protect it. Nobody speaks. Sound: Heavy rain. No music. Photorealistic, cinematic, natural motion.",
-  "seconds": "4",
-  "seed": "5",
-  "size": "1536x864",
-  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-p-paper.jpg",
-  "check": false
- },
- {
   "id": "f01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The frightened man steps out of the darkness under the tin shed, looking over his shoulder. Nobody speaks. Sound: Heavy rain on the tin roof. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",

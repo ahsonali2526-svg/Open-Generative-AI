@@ -148,7 +148,7 @@
  },
  {
   "id": "f-s-site",
-  "prompt": "Harsh afternoon sun, a wide establishing shot of a busy construction site in Hyderabad, Sindh: a tall nine-storey concrete frame with bamboo scaffolding, workers, a cement mixer, a big blue banner on the frame, dust in the air Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "prompt": "Harsh afternoon sun, a wide establishing shot of a busy construction site in Hyderabad, Sindh: a tall nine-storey concrete frame with bamboo scaffolding, workers, a cement mixer, a plain blue cloth sheet with no writing hanging on the frame, dust in the air Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1536x864",
   "seed": "3"
