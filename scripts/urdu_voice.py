@@ -1,10 +1,9 @@
 """Urdu voices and Urdu subtitles, free, on GitHub's computers.
 
 Two jobs, picked by MODE:
-  speak       Reads LINES (one per line, "voice | Urdu text") aloud with Indic Parler-TTS
-              (AI4Bharat, Apache-2.0, Urdu supported). "voice" is a plain-English description
-              such as "young man, soft and hesitant". Saves one .wav per line plus all lines
-              joined, zipped as out/voices-<time>.zip.
+  speak       Reads LINES (one Urdu sentence per line) aloud with urdu-matcha-tts
+              (Apache-2.0, one narrator voice) and the Vocos vocoder. Saves one .wav per line
+              plus all lines joined, zipped as out/voices-<time>.zip. PACE above 1 is slower.
   transcribe  Writes down the Urdu speech in the file at URL with Whisper large-v3
               (faster-whisper) and saves an .srt subtitle file to out/.
 Also writes what it heard into the run summary, so a voice can be checked without listening.
@@ -23,15 +22,6 @@ URL = os.environ.get("URL", "").strip()
 OUT = "out"
 SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
 STAMP = time.strftime("%Y%m%d-%H%M%S")
-VOICES = {
-    "narrator": "A calm adult man with a deep, clear voice narrates slowly and expressively. Very clear audio, no background noise.",
-    "young": "A young man in his early twenties speaks softly and hesitantly with a slightly low pitch and slow pace. Very clear audio, no background noise.",
-    "father": "An older man in his fifties speaks warmly and slowly in a deep, slightly rough voice. Very clear audio, no background noise.",
-    "rich": "A confident young man speaks in a mocking, expressive tone at a moderate pace. Very clear audio, no background noise.",
-    "gruff": "A middle-aged man speaks loudly and fast in a gruff, harsh voice. Very clear audio, no background noise.",
-    "nervous": "A nervous middle-aged man speaks quietly and quickly, almost whispering. Very clear audio, no background noise.",
-}
-
 
 def note(text):
     print(text, flush=True)
@@ -73,45 +63,44 @@ def transcribe():
 
 def speak():
     import numpy as np
+    import onnxruntime as ort
     import soundfile as sf
     import torch
-    from parler_tts import ParlerTTSForConditionalGeneration
-    from transformers import AutoTokenizer
+    from huggingface_hub import hf_hub_download
+    from vocos import Vocos
 
-    items = []
-    for raw in LINES.replace("\\n", "\n").splitlines():
-        if "|" not in raw:
-            continue
-        voice, text = (x.strip() for x in raw.split("|", 1))
-        if text:
-            items.append((voice, text))
-    if not items:
-        sys.exit('Write one line per sentence as "voice | Urdu text".')
-    torch.manual_seed(int(os.environ.get("SEED", "7")))
-    name = "ai4bharat/indic-parler-tts"
-    model = ParlerTTSForConditionalGeneration.from_pretrained(name)
-    tok = AutoTokenizer.from_pretrained(name)
-    dtok = AutoTokenizer.from_pretrained(model.config.text_encoder._name_or_path)
-    rate = model.config.sampling_rate
+    texts = [ln.split("|", 1)[-1].strip() for ln in LINES.replace("\\n", "\n").splitlines() if ln.strip()]
+    texts = [t for t in texts if t]
+    if not texts:
+        sys.exit("Write one Urdu sentence per line.")
+    repo = "AhsanTalal/urdu-matcha-tts"
+    vocab = json.load(open(hf_hub_download(repo, "vocab.json"), encoding="utf-8"))
+    sess = ort.InferenceSession(hf_hub_download(repo, "matcha_tts.onnx"), providers=["CPUExecutionProvider"])
+    vocos = Vocos.from_pretrained("charactr/vocos-mel-22khz")
+    rate = 22050
+    space = vocab.get(" ", 0)
     os.makedirs(OUT, exist_ok=True)
     files, joined, wmodel, report = [], [], None, []
-    for i, (voice, text) in enumerate(items, 1):
-        desc = VOICES.get(voice.lower(), voice)
+    for i, text in enumerate(texts, 1):
         start = time.time()
-        d = dtok(desc, return_tensors="pt")
-        p = tok(text, return_tensors="pt")
-        audio = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask,
-                               prompt_input_ids=p.input_ids, prompt_attention_mask=p.attention_mask)
-        audio = audio.cpu().numpy().squeeze().astype("float32")
-        fname = os.path.join(OUT, f"line-{i:02d}-{re.sub(r'[^a-z0-9]+', '-', voice.lower())[:20]}.wav")
+        ids = [0]
+        for ch in text:
+            ids += [vocab.get(ch, space), 0]
+        x = np.array([ids], dtype=np.int64)
+        outs = sess.run(None, {"x": x, "x_lengths": np.array([x.shape[1]], dtype=np.int64),
+                                "scales": np.array([0.667, float(os.environ.get("PACE", "1.0"))], dtype=np.float32)})
+        mel = torch.from_numpy(outs[0]).float()
+        with torch.no_grad():
+            audio = vocos.decode(mel).squeeze().numpy().astype("float32")
+        fname = os.path.join(OUT, f"line-{i:02d}.wav")
         sf.write(fname, audio, rate)
         files.append(fname)
         joined += [audio, np.zeros(int(rate * 0.6), dtype="float32")]
         segs, wmodel = heard(fname, wmodel)
         got = " ".join(t for _, _, t in segs)
-        report.append(f"| {i} | {voice} | {text} | {got} | {len(audio) / rate:.1f} s | {time.time() - start:.0f} s |")
+        report.append(f"| {i} | {text} | {got} | {len(audio) / rate:.1f} s | {time.time() - start:.0f} s |")
     sf.write(os.path.join(OUT, "all-lines.wav"), np.concatenate(joined), rate)
-    note("### Lines read aloud, and what Whisper heard back\n| # | Voice | Written | Heard | Length | Took |\n|---|---|---|---|---|---|\n" + "\n".join(report))
+    note("### Lines read aloud, and what Whisper heard back\n| # | Written | Heard | Length | Took |\n|---|---|---|---|---|\n" + "\n".join(report))
     dest = os.path.join(OUT, f"voices-{STAMP}.zip")
     with zipfile.ZipFile(dest, "w") as z:
         for f in files + [os.path.join(OUT, "all-lines.wav")]:

@@ -1,6 +1,6 @@
 name: Urdu voice
 
-# Free Urdu voices for characters, and Urdu subtitles, on GitHub's computers. No key, no cost.
+# A free Urdu narrator voice, and Urdu subtitles, on GitHub's computers. No key, no cost.
 # This repo is public, so anyone can read the lines in the run's log.
 on:
   workflow_dispatch:
@@ -12,19 +12,19 @@ on:
         type: choice
         options: [speak, transcribe]
       lines:
-        description: 'For speak: one line per sentence, "voice | Urdu text". Voices: narrator, young, father, rich, gruff, nervous, or describe one in English. Use \n between lines.'
+        description: 'For speak: one Urdu sentence per line (narrator voice). Use \n between lines.'
         required: false
-        default: "narrator | کہتے ہیں عمارت اینٹ سے کھڑی ہوتی ہے۔"
+        default: "کہتے ہیں عمارت اینٹ سے کھڑی ہوتی ہے۔"
         type: string
       url:
         description: "For transcribe: link to the video or audio file"
         required: false
         default: ""
         type: string
-      seed:
-        description: "Seed number, to get the same voice again"
+      pace:
+        description: "Speaking pace: 1.0 normal, 1.2 slower"
         required: false
-        default: "7"
+        default: "1.0"
         type: string
 
 permissions:
@@ -50,7 +50,7 @@ jobs:
         run: |
           if [ "${{ inputs.mode }}" = "speak" ]; then
             pip install -q --index-url https://download.pytorch.org/whl/cpu torch==2.11.0 torchaudio==2.11.0
-            pip install -q git+https://github.com/huggingface/parler-tts.git
+            pip install -q onnxruntime vocos huggingface_hub
           fi
           pip install -q faster-whisper soundfile numpy
       - name: Run
@@ -59,7 +59,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           LINES: ${{ inputs.lines }}
           URL: ${{ inputs.url }}
-          SEED: ${{ inputs.seed }}
+          PACE: ${{ inputs.pace }}
         run: python3 -I scripts/urdu_voice.py
       - name: Attach the result to the "Free videos" release
         env:
