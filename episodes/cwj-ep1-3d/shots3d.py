@@ -29,7 +29,7 @@ S = [
  ("t03", "pappu", f"a skinny boy in a red cap has just skidded his bicycle to a stop at the front of the tea stall, out of breath, pointing back down the lane, glass cups rattling, {STALL}", "The boy, out of breath, points back down the lane and shouts urgently.", "pappu", "Chacha! Kapre wali dukaan mein chori ho gayi!", "چاچا! کپڑے والی دکان میں چوری ہو گئی!", 5, "bicycle bell, cups rattling"),
  ("t04", "bashir", f"close-up of the tea seller with the big white moustache holding a small glass of tea near his lips, calm knowing smile, {STALL}", "He takes a slow sip of tea, lowers the glass and speaks calmly with a small smile.", "bashir", "Pehle chai... phir sach.", "پہلے چائے... پھر سچ۔", 4, "quiet bazaar"),
  ("s01", "bashir+pappu", f"wide shot, the moustached tea seller and the boy in the red cap with a green parrot on his shoulder walk into the shop, a small crowd at the door, {SHOP}", "The tea seller and the boy walk into the shop, the camera slowly pushes in, people step aside.", None, "", "", 4, "shop bell, murmuring crowd"),
- ("s02", "nusrat", f"medium close-up, the auntie in magenta crying at the wooden counter, pointing at a small red velvet ring tray that is completely empty with no ring and no jewellery on it, {SHOP}", "She sobs and points at the empty velvet tray on the counter.", "nusrat", "Abhi yahin counter pe rakhi thi, Bashir bhai!", "ابھی یہیں کاؤنٹر پہ رکھی تھی، بشیر بھائی!", 5, "sniffling"),
+ ("s02", "nusrat", f"medium close-up, the auntie in magenta crying at the wooden counter, holding up an empty open red velvet ring box toward the viewer, the box is empty inside, no ring anywhere, {SHOP}", "She sobs and points at the empty velvet tray on the counter.", "nusrat", "Abhi yahin counter pe rakhi thi, Bashir bhai!", "ابھی یہیں کاؤنٹر پہ رکھی تھی، بشیر بھائی!", 5, "sniffling"),
  ("s03", "karim", f"medium shot, the chubby shopkeeper behind the counter wiping sweat off his forehead with a handkerchief, {SHOP}", "He nervously wipes the sweat off his forehead and protests.", "karim", "Meri dukaan mein aaj tak chori nahi hui!", "میری دکان میں آج تک چوری نہیں ہوئی!", 5, "fan whirring"),
  ("s04", "rukhsana", f"medium shot, the aunty in purple clutches her huge brown handbag to her chest, eyes darting sideways suspiciously, {SHOP}", "She hugs her big handbag tighter and glances left and right.", None, "", "", 3, "a nervous hum"),
  ("s05", "bilal", f"full shot, the shy teenage delivery boy with rolled-up shalwar cuffs stacks folded dupattas on a shelf, {SHOP}", "He carefully places a pile of folded dupattas on the shelf and looks back shyly.", None, "", "", 3, "cloth rustling"),
@@ -66,12 +66,12 @@ frames, shots, plan = [], [], []
 for sid, ref, scene, action, who, roman, urdu, secs, sound in S:
     fid = "f-" + sid
     if ref is None:
-        frames.append({"id": fid, "prompt": scene, "spaces": "black-forest-labs/FLUX.1-schnell", "size": "1024x1536", "seed": "5"})
+        frames.append({"id": fid, "prompt": scene.replace(VERT, "No people, no faces, no characters, no animals in the picture. " + VERT), "spaces": "black-forest-labs/FLUX.1-schnell", "size": "1024x1536", "seed": "9"})
     else:
         n = ref.count("+") + 1
         frames.append({"id": fid, "prompt": f"{KEEP[n]} {STYLE} {scene[0].upper() + scene[1:]}. {VERT}",
                        "image": f"{RAW}/refs3d/{ref.replace('+', '-and-')}.png",
-                       "spaces": "black-forest-labs/FLUX.1-Kontext-Dev", "seed": "5"})
+                       "spaces": "black-forest-labs/FLUX.1-Kontext-Dev", "seed": "8" if sid == "s02" else "5"})
     speech = (f'Speaking clearly in Urdu {VOICE[who]}, the line is: "{roman}" Natural lip movement matching the words.' if who else "Nobody speaks.")
     shots.append({"id": sid, "prompt": f"{CLIPSTYLE} {action} {speech} Sound: {sound}. No music.",
                   "seconds": str(secs + (1 if who else 0)), "seed": "11", "size": "1024x1536",

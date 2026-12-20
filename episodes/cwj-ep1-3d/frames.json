@@ -50,10 +50,10 @@
  },
  {
   "id": "f-s02",
-  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Medium close-up, the auntie in magenta crying at the wooden counter, pointing at a small red velvet ring tray that is completely empty with no ring and no jewellery on it, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Medium close-up, the auntie in magenta crying at the wooden counter, holding up an empty open red velvet ring box toward the viewer, the box is empty inside, no ring anywhere, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/refs3d/nusrat.png",
   "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
-  "seed": "5"
+  "seed": "8"
  },
  {
   "id": "f-s03",
@@ -92,17 +92,17 @@
  },
  {
   "id": "f-c02",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of the torn corner of a pink dupatta lying on a wooden shop counter, loose threads. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of the torn corner of a pink dupatta lying on a wooden shop counter, loose threads. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "5"
+  "seed": "9"
  },
  {
   "id": "f-c03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a huge brown leather handbag lying open on a wooden shop counter, its zip wide open, dark inside. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a huge brown leather handbag lying open on a wooden shop counter, its zip wide open, dark inside. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "5"
+  "seed": "9"
  },
  {
   "id": "f-c04",
@@ -176,10 +176,10 @@
  },
  {
   "id": "f-r03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a wooden shop counter piled with things tipped out of a handbag: a whole green cabbage, three plastic combs, a TV remote, a steel lunchbox, tissues, keys, no ring. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a wooden shop counter piled with things tipped out of a handbag: a whole green cabbage, three plastic combs, a TV remote, a steel lunchbox, tissues, keys, no ring. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "5"
+  "seed": "9"
  },
  {
   "id": "f-r04",
@@ -211,10 +211,10 @@
  },
  {
   "id": "f-v03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a small gold ring with a red stone spinning on a wooden floor, light sparkling off it. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a small gold ring with a red stone spinning on a wooden floor, light sparkling off it. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "5"
+  "seed": "9"
  },
  {
   "id": "f-v04",
@@ -253,10 +253,10 @@
  },
  {
   "id": "f-x02",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a dented steel tea kettle and a single blue-green peacock feather on a wooden tea stall counter at dusk, a long dark human shadow falling across them, dramatic lighting. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a dented steel tea kettle and a single blue-green peacock feather on a wooden tea stall counter at dusk, a long dark human shadow falling across them, dramatic lighting. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "5"
+  "seed": "9"
  },
  {
   "id": "f-x03",
