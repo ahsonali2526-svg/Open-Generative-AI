@@ -4,6 +4,7 @@ REPO = "/home/claude/open-generative-ai/episodes/cwj-ep1-3d"
 RAW = "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets"
 STYLE = "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed."
 VERT = "Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles."
+PROPSTYLE = "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed."
 CLIPSTYLE = "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting."
 VOICE = {
  "bashir": "in a deep, warm, amused Pakistani uncle's voice",
@@ -66,7 +67,7 @@ frames, shots, plan = [], [], []
 for sid, ref, scene, action, who, roman, urdu, secs, sound in S:
     fid = "f-" + sid
     if ref is None:
-        frames.append({"id": fid, "prompt": scene.replace(VERT, "No people, no faces, no characters, no animals in the picture. " + VERT), "spaces": "black-forest-labs/FLUX.1-schnell", "size": "1024x1536", "seed": "9"})
+        frames.append({"id": fid, "prompt": scene.replace(STYLE, PROPSTYLE).replace(VERT, "An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. " + VERT), "spaces": "black-forest-labs/FLUX.1-schnell", "size": "1024x1536", "seed": "12"})
     else:
         n = ref.count("+") + 1
         frames.append({"id": fid, "prompt": f"{KEEP[n]} {STYLE} {scene[0].upper() + scene[1:]}. {VERT}",

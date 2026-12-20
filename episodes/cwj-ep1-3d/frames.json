@@ -92,17 +92,17 @@
  },
  {
   "id": "f-c02",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of the torn corner of a pink dupatta lying on a wooden shop counter, loose threads. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed. Extreme close-up of the torn corner of a pink dupatta lying on a wooden shop counter, loose threads. An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "9"
+  "seed": "12"
  },
  {
   "id": "f-c03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a huge brown leather handbag lying open on a wooden shop counter, its zip wide open, dark inside. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed. Extreme close-up of a huge brown leather handbag lying open on a wooden shop counter, its zip wide open, dark inside. An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "9"
+  "seed": "12"
  },
  {
   "id": "f-c04",
@@ -176,10 +176,10 @@
  },
  {
   "id": "f-r03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a wooden shop counter piled with things tipped out of a handbag: a whole green cabbage, three plastic combs, a TV remote, a steel lunchbox, tissues, keys, no ring. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed. Close-up of a wooden shop counter piled with things tipped out of a handbag: a whole green cabbage, three plastic combs, a TV remote, a steel lunchbox, tissues, keys, no ring. An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "9"
+  "seed": "12"
  },
  {
   "id": "f-r04",
@@ -211,10 +211,10 @@
  },
  {
   "id": "f-v03",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Extreme close-up of a small gold ring with a red stone spinning on a wooden floor, light sparkling off it. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed. Extreme close-up of a small gold ring with a red stone spinning on a wooden floor, light sparkling off it. An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "9"
+  "seed": "12"
  },
  {
   "id": "f-v04",
@@ -253,10 +253,10 @@
  },
  {
   "id": "f-x02",
-  "prompt": "Still frame from a modern 3D animated family feature film, soft rounded stylized characters with big expressive eyes, smooth subsurface-scattered skin, warm global illumination, cinematic lighting, rich colors, highly detailed. Close-up of a dented steel tea kettle and a single blue-green peacock feather on a wooden tea stall counter at dusk, a long dark human shadow falling across them, dramatic lighting. No people, no faces, no characters, no animals in the picture. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Still frame from a modern 3D animated feature film, stylized props and set, warm global illumination, cinematic lighting, shallow depth of field, rich colors, highly detailed. Close-up of a dented steel tea kettle and a single blue-green peacock feather on a wooden tea stall counter at dusk, a long dark human shadow falling across them, dramatic lighting. An empty scene with only objects: no people, no faces, no eyes, no characters, no animals. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1024x1536",
-  "seed": "9"
+  "seed": "12"
  },
  {
   "id": "f-x03",
