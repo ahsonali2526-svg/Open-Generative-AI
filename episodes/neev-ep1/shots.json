@@ -3,7 +3,7 @@
   "id": "c01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow crane down from the stormy sky to the dark unfinished concrete building, rain pouring, a lightning flash. Nobody speaks. Sound: Heavy rain and rolling thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
-  "seed": "15",
+  "seed": "25",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-building.jpg",
   "check": false
@@ -57,7 +57,7 @@
   "id": "c07",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He leans back and laughs at the young man off camera. He says in Urdu, clearly, in a loud, rough, mocking man's voice: \"Abe pehle bolna to seekh le!\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "188",
+  "seed": "288",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-havaldar.jpg",
   "check": true
@@ -75,7 +75,7 @@
   "id": "c09",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. His trembling hand squeezes the folded paper tighter, water drips from his fingers. Nobody speaks. Sound: Rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "15",
+  "seed": "25",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-hand.jpg",
   "check": false
@@ -282,7 +282,7 @@
   "id": "s01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow crane up the tall concrete frame of the building site, workers moving, dust in the sun. Nobody speaks. Sound: Construction noise, a cement mixer, hammering. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
-  "seed": "5",
+  "seed": "25",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-s-site.jpg",
   "check": false
@@ -361,7 +361,7 @@
  },
  {
   "id": "s10",
-  "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He laughs and points mockingly at the plumb bob off camera. He says in Urdu, clearly, in a confident, smug, mocking young man's voice: \"Rahmat chacha, tumhara yeh lattu meri degree se bara ho gaya hai?\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
+  "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He laughs and points mockingly at the plumb bob off camera. He says in Urdu, clearly, in a confident, smug, mocking young man's voice: \"Rahmat chacha, tumhara yeh lattu meri degree se bada ho gaya hai?\" Sound: Construction noise. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
   "seed": "66",
   "size": "1536x896",
@@ -606,7 +606,7 @@
   "id": "p01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He signs the paper with the gold pen and slides it across the counter. Nobody speaks. Sound: Rain on the roof, a ceiling fan. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "5",
+  "seed": "15",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-faraz-station.jpg",
   "check": false
