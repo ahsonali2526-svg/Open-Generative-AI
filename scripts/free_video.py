@@ -5,16 +5,19 @@ Free Spaces give anonymous visitors only a small amount of GPU time, so a run ca
 with a "quota" message. Then try again later or try another Space.
 
 Settings come from environment variables: PROMPT, SECONDS, SEED, SPACES (comma list, tried in order),
-and SIZE (optional, e.g. 864x1536 for a vertical video).
-The video is saved to out/.
+SIZE (optional, e.g. 864x1536 for a vertical video), and IMAGE (optional link to a picture).
+With IMAGE, the picture goes into the Space's image box: a video Space starts the clip from it
+(so a character keeps the same face), and an image-editing Space changes it as the prompt says.
+The result (a video, or a picture from an image Space) is saved to out/.
 """
 import json
 import os
 import shutil
 import sys
 import time
+import urllib.request
 
-from gradio_client import Client
+from gradio_client import Client, handle_file
 
 PROMPT = os.environ.get("PROMPT", "").strip()
 SECONDS = float(os.environ.get("SECONDS", "3") or 3)
@@ -22,6 +25,8 @@ SEED = int(os.environ.get("SEED", "-1") or -1)
 SPACES = [s.strip() for s in os.environ.get("SPACES", "Lightricks/LTX-2-3").split(",") if s.strip()]
 SIZE = os.environ.get("SIZE", "").lower().replace(" ", "")
 WIDTH, HEIGHT = (int(x) for x in SIZE.split("x")) if "x" in SIZE else (None, None)
+IMAGE_URL = os.environ.get("IMAGE", "").strip()
+IMAGE_PATH = None
 OUT_DIR = "out"
 SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
 
@@ -55,6 +60,9 @@ def pick_endpoint(api):
     return best
 
 
+USED_IMAGE = [False]
+
+
 def value_for(p):
     w = words(p)
     comp = str(p.get("component") or "").lower()
@@ -62,7 +70,10 @@ def value_for(p):
     default = p.get("parameter_default")
     if "prompt" in w and "negative" not in w and "enhance" not in w:
         return PROMPT
-    if comp in ("image", "video", "audio", "file", "imageslider"):
+    if IMAGE_PATH and not USED_IMAGE[0] and (comp in ("image", "file") or "image" in w) and "prompt" not in w:
+        USED_IMAGE[0] = True
+        return handle_file(IMAGE_PATH)
+    if comp in ("image", "video", "audio", "file", "imageslider", "gallery"):
         return None
     if "randomize" in w or "random seed" in w or "random_seed" in w:
         return SEED < 0
@@ -110,6 +121,7 @@ def try_space(space):
     if not endpoint:
         raise RuntimeError("no endpoint with a prompt box")
     params = api["named_endpoints"][endpoint]["parameters"]
+    USED_IMAGE[0] = False
     args = [value_for(p) for p in params]
     shown = {(p.get("parameter_name") or p.get("label")): a for p, a in zip(params, args)}
     note(f"Endpoint `{endpoint}` with settings:\n```\n{json.dumps(shown, indent=1, default=str)[:3000]}\n```")
@@ -121,7 +133,8 @@ def try_space(space):
     os.makedirs(OUT_DIR, exist_ok=True)
     stamp = time.strftime("%Y%m%d-%H%M%S")
     ext = os.path.splitext(path)[1] or ".mp4"
-    dest = os.path.join(OUT_DIR, f"free-video-{stamp}{ext}")
+    kind = "video" if ext.lower() in (".mp4", ".webm", ".mov", ".mkv") else "image"
+    dest = os.path.join(OUT_DIR, f"free-{kind}-{stamp}{ext}")
     shutil.copy(path, dest)
     note(f"Done in {time.time() - start:.0f} s with `{space}`: `{dest}` ({os.path.getsize(dest) / 1e6:.1f} MB)")
     return dest
@@ -132,6 +145,18 @@ def main():
         sys.exit("Type a prompt first.")
     if not 1 <= SECONDS <= 10:
         sys.exit("Seconds must be between 1 and 10.")
+    global IMAGE_PATH
+    if IMAGE_URL:
+        if not IMAGE_URL.startswith("https://"):
+            sys.exit("The picture link must start with https://")
+        ext = os.path.splitext(IMAGE_URL.split("?")[0])[1].lower()
+        if ext not in (".png", ".jpg", ".jpeg", ".webp"):
+            ext = ".png"
+        IMAGE_PATH = os.path.abspath(f"input-image{ext}")
+        req = urllib.request.Request(IMAGE_URL, headers={"User-Agent": "free-video-workflow"})
+        with urllib.request.urlopen(req, timeout=60) as r, open(IMAGE_PATH, "wb") as f:
+            f.write(r.read(20_000_000))
+        note(f"Starting from the picture at {IMAGE_URL}")
     errors = []
     for space in SPACES:
         try:
