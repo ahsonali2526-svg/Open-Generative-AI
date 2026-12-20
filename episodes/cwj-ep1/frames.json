@@ -50,7 +50,7 @@
  },
  {
   "id": "f-s02",
-  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Comic book illustration with bold black ink outlines, hard cel shading, halftone dot texture, punchy saturated colors. Medium close-up, the auntie in magenta crying at the wooden counter, pointing at an empty red velvet ring tray, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Comic book illustration with bold black ink outlines, hard cel shading, halftone dot texture, punchy saturated colors. Medium close-up, the auntie in magenta crying at the wooden counter, pointing at a small red velvet ring tray that is completely empty with no ring and no jewellery on it, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/refs/nusrat.png",
   "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
   "seed": "5"
