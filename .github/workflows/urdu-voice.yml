@@ -48,9 +48,12 @@ jobs:
           python-version: "3.11"
       - name: Install
         run: |
-          pip install -q --index-url https://download.pytorch.org/whl/cpu torch
+          if [ "${{ inputs.mode }}" = "speak" ]; then
+            pip install -q git+https://github.com/huggingface/parler-tts.git
+            TV=$(python3 -c "import torch; print(torch.__version__.split('+')[0])")
+            pip install -q "torchaudio==$TV"
+          fi
           pip install -q faster-whisper soundfile numpy
-          if [ "${{ inputs.mode }}" = "speak" ]; then pip install -q git+https://github.com/huggingface/parler-tts.git; fi
       - name: Run
         id: run
         env:
