@@ -1,0 +1,30 @@
+[
+ {
+  "id": "img-s06-pixel-v4",
+  "prompt": "Extremely pixelated 8-bit pixel art, like an old NES or SNES game background, image made of large visible square pixel blocks about 12 pixels wide, tiny sprite character, 12-color palette, no anti-aliasing, no gradients. a young man in a white shalwar kameez and brown shawl walking down a village lane between mud-brick houses at sunset, two goats. Pixel art.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "3"
+ },
+ {
+  "id": "img-s08-lowpoly-v4",
+  "prompt": "Low poly 3D illustration, everything including the person is built from a few dozen large flat-colored triangles, faceted polygon face with no eyes or details, angular geometric goats, polygonal houses, polygonal sun, flat shading, clean minimal low-poly game art. a young man in a white shalwar kameez and brown shawl walking down a village lane between mud-brick houses at sunset, two goats. Low poly.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "3"
+ },
+ {
+  "id": "img-s06-pixel-v5",
+  "prompt": "Extremely pixelated 8-bit pixel art, like an old NES or SNES game background, image made of large visible square pixel blocks about 12 pixels wide, tiny sprite character, 12-color palette, no anti-aliasing, no gradients. a young man in a white shalwar kameez and brown shawl walking down a village lane between mud-brick houses at sunset, two goats. Pixel art.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "41"
+ },
+ {
+  "id": "img-s08-lowpoly-v5",
+  "prompt": "Low poly 3D illustration, everything including the person is built from a few dozen large flat-colored triangles, faceted polygon face with no eyes or details, angular geometric goats, polygonal houses, polygonal sun, flat shading, clean minimal low-poly game art. a young man in a white shalwar kameez and brown shawl walking down a village lane between mud-brick houses at sunset, two goats. Low poly.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "41"
+ }
+]
