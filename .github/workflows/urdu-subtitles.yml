@@ -1,0 +1,51 @@
+name: Urdu subtitles
+
+# Writes down the Urdu speech in a video and saves an .srt subtitle file. Free, no key.
+# Also a quick check that an AI clip's Urdu dialogue came out right.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link to the video or audio file (for example a file on the Free videos release)"
+        required: true
+        type: string
+      language:
+        description: "Language code: ur for Urdu, en for English"
+        required: false
+        default: "ur"
+        type: string
+
+permissions:
+  contents: write   # to attach the .srt to the "Free videos" release
+
+concurrency:
+  group: urdu-subtitles
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/urdu_subtitles.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q faster-whisper
+      - name: Write subtitles
+        id: run
+        env:
+          URL: ${{ inputs.url }}
+          LANG_CODE: ${{ inputs.language }}
+        run: python3 -I scripts/urdu_subtitles.py
+      - name: Attach the subtitles to the "Free videos" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FILE: ${{ steps.run.outputs.file }}
+        run: |
+          gh release view free-videos >/dev/null 2>&1 || \
+            gh release create free-videos --title "Free videos" --notes "Videos made by the Free video workflow." --latest=false
+          gh release upload free-videos "$FILE" --clobber
