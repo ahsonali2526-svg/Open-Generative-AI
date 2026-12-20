@@ -1,0 +1,100 @@
+[
+ {
+  "id": "img-s03-watercolor-v2",
+  "prompt": "Watercolor painting. Loose wet-on-wet watercolor illustration on rough cold-press paper, soft bleeding color washes, pigment blooms, unpainted white paper edges, visible brush strokes, no photographic detail. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Traditional watercolor art. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s03-watercolor-v3",
+  "prompt": "Watercolor painting. Loose wet-on-wet watercolor illustration on rough cold-press paper, soft bleeding color washes, pigment blooms, unpainted white paper edges, visible brush strokes, no photographic detail. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Traditional watercolor art. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s04-clay-v2",
+  "prompt": "Claymation. Handmade plasticine clay stop-motion miniature, chunky clay figure with visible fingerprints and sculpting marks, clay goats, clay houses, tiny handmade set, tilt-shift macro photo. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Everything made of modelling clay. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s04-clay-v3",
+  "prompt": "Claymation. Handmade plasticine clay stop-motion miniature, chunky clay figure with visible fingerprints and sculpting marks, clay goats, clay houses, tiny handmade set, tilt-shift macro photo. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Everything made of modelling clay. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s05-paper-v2",
+  "prompt": "Paper cut-out art. Layered papercraft diorama, every shape cut from flat colored construction paper, the man is a flat paper cut-out figure, stacked paper layers with drop shadows, torn paper edges, paper texture, no 3D shading. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Made entirely of cut paper. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s05-paper-v3",
+  "prompt": "Paper cut-out art. Layered papercraft diorama, every shape cut from flat colored construction paper, the man is a flat paper cut-out figure, stacked paper layers with drop shadows, torn paper edges, paper texture, no 3D shading. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Made entirely of cut paper. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s06-pixel-v2",
+  "prompt": "Pixel art. 16-bit retro video game screenshot, very low resolution, big chunky square pixels, limited 16-color palette, dithering, hard pixel edges, sprite character. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Retro pixel art, upscaled with nearest neighbour. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s06-pixel-v3",
+  "prompt": "Pixel art. 16-bit retro video game screenshot, very low resolution, big chunky square pixels, limited 16-color palette, dithering, hard pixel edges, sprite character. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Retro pixel art, upscaled with nearest neighbour. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s08-lowpoly-v2",
+  "prompt": "Low-poly 3D art. Faceted low polygon render, every object made of large flat-shaded triangles, the man is a simple low-poly figure with no facial detail, geometric goats, geometric houses, minimal polygons, video game style. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Low polygon count, flat shading. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s08-lowpoly-v3",
+  "prompt": "Low-poly 3D art. Faceted low polygon render, every object made of large flat-shaded triangles, the man is a simple low-poly figure with no facial detail, geometric goats, geometric houses, minimal polygons, video game style. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Low polygon count, flat shading. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s09-felt-v2",
+  "prompt": "Needle-felted wool stop-motion. A handmade felt puppet scene, the man is a fuzzy wool puppet with stitched clothes, felt goats, houses made of felt and fabric, visible wool fibres and stitching, miniature set, macro photo. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Everything made of felt and wool. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s09-felt-v3",
+  "prompt": "Needle-felted wool stop-motion. A handmade felt puppet scene, the man is a fuzzy wool puppet with stitched clothes, felt goats, houses made of felt and fabric, visible wool fibres and stitching, miniature set, macro photo. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Everything made of felt and wool. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ },
+ {
+  "id": "img-s10-truckart-v2",
+  "prompt": "Pakistani truck art folk painting. Flat glossy enamel paint in bright red, yellow, green and blue, ornate floral border frame, decorative patterns, naive folk-art figures, hand-painted, no vehicles. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Vibrant folk art painting. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "5"
+ },
+ {
+  "id": "img-s10-truckart-v3",
+  "prompt": "Pakistani truck art folk painting. Flat glossy enamel paint in bright red, yellow, green and blue, ornate floral border frame, decorative patterns, naive folk-art figures, hand-painted, no vehicles. Scene: a young man in a white shalwar kameez with a brown shawl walking down a narrow village lane between mud-brick houses at sunset, two goats by a doorway, orange sky. Vibrant folk art painting. Widescreen, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x896",
+  "seed": "23"
+ }
+]
