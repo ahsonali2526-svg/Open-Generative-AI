@@ -1,0 +1,73 @@
+name: Free video
+
+# Makes a short AI video for free by calling a public Hugging Face demo (Space)
+# anonymously from GitHub's computers. No key, no account, no cost.
+# This repo is public, so anyone can read the prompt in the run's log.
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "What the video should show (describe it like a camera shot)"
+        required: true
+        type: string
+      seconds:
+        description: "Length in seconds, 1 to 10"
+        required: true
+        default: "3"
+        type: string
+      seed:
+        description: "Seed number to repeat a clip, or -1 for a new one each time"
+        required: true
+        default: "-1"
+        type: string
+      spaces:
+        description: "Free Spaces to try, in order"
+        required: true
+        default: "Lightricks/LTX-2-3"
+        type: string
+
+permissions:
+  contents: write   # to attach the video to the "Free videos" release
+
+concurrency:
+  group: free-video
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/free_video.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q gradio_client
+      - name: Make the video
+        id: make
+        env:
+          PROMPT: ${{ inputs.prompt }}
+          SECONDS: ${{ inputs.seconds }}
+          SEED: ${{ inputs.seed }}
+          SPACES: ${{ inputs.spaces }}
+        run: python3 -I scripts/free_video.py
+      - name: Attach the video to the "Free videos" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO: ${{ steps.make.outputs.video }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh release view free-videos >/dev/null 2>&1 || \
+            gh release create free-videos --title "Free videos" --notes "Videos made by the Free video workflow. Newest at the top of the list of files." --latest=false
+          gh release upload free-videos "$VIDEO" --clobber
+          echo "Download: ${{ github.server_url }}/${{ github.repository }}/releases/tag/free-videos" >> "$GITHUB_STEP_SUMMARY"
+      - name: Also keep it with this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/
+          retention-days: 30
+        continue-on-error: true

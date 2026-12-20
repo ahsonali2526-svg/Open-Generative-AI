@@ -27,6 +27,10 @@
 
 The studio's video models run on paid Muapi credits. For free clips, [`colab/free-video-wan.ipynb`](colab/free-video-wan.ipynb) runs the open Wan 2.1 1.3B model on Colab's free T4 GPU: pick **Runtime → Change runtime type → T4 GPU**, then **Runtime → Run all**, and type your prompt in Step 2. Details in [`colab/README.md`](colab/README.md).
 
+### Free video button on GitHub (no key, no Colab)
+
+The **Free video** workflow (`.github/workflows/free-video.yml`) asks a free public Hugging Face demo (Lightricks' LTX 2.3 by default) to make the clip, running on GitHub's computers. Open the **Actions** tab, pick **Free video**, press **Run workflow**, type the prompt and the length, and press the green **Run workflow** button. The video appears in the [Free videos release](../../releases/tag/free-videos) when the run finishes. Free demos give anonymous visitors only a little GPU time, so a run can be refused; try again later. The repo is public, so the prompt shows in the run's log.
+
 ## 💰 Turn This Into Your Own Product — White Label & Resell
 
 Want to launch this as **your own branded AI studio** and charge your own customers for it? [MuAPI White Label](https://muapi.ai/white-label?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai) lets you spin up a fully white-labeled version of this app — your logo, your colors, your custom domain, your own pricing — with zero infra to manage. You keep the markup on every generation; MuAPI handles the models, the queue, and the billing plumbing underneath.
