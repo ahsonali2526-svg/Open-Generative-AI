@@ -190,7 +190,7 @@
  },
  {
   "id": "f-s-gap",
-  "prompt": "Harsh daylight, extreme close-up at the base of a raw concrete column at a construction site, a brass plumb bob hanging on a string a hand's width away from the leaning column Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "prompt": "Harsh daylight, extreme close-up at the base of a raw concrete column at a construction site, a single brass plumb bob hanging on one string a clear hand's width away from a slightly tilted column, the gap between string and concrete clearly visible Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
   "spaces": "black-forest-labs/FLUX.1-schnell",
   "size": "1536x864",
   "seed": "3"
@@ -302,7 +302,7 @@
  },
  {
   "id": "f-amma-door",
-  "prompt": "Keep this exact same woman, same face, same maroon and mustard dupatta over her head, same mustard shalwar kameez. Now wearing a white dupatta of mourning, standing in the wooden doorway of her mud-brick house in soft daylight, close-up, eyes red from crying, looking down at something offered to her Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "prompt": "Keep this exact same woman, same face, same maroon and mustard dupatta over her head, same mustard shalwar kameez. Same wrinkled face and grey hair, only her dupatta is now plain white for mourning. Standing in the wooden doorway of her mud-brick house in soft daylight, close-up, eyes red from crying, looking down at something offered to her Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
   "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-amma.webp",
   "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
   "seed": "3"
@@ -316,7 +316,7 @@
  },
  {
   "id": "f-faraz-station",
-  "prompt": "Keep this exact same young man, same face, same neat styled hair, same crisp white shirt. Now at night inside a dim old Pakistani police station under one tube light, sitting at the wooden counter signing a paper with a gold pen, sunglasses in his shirt pocket, medium shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "prompt": "Keep this exact same young man, same face, same neat styled hair, same crisp white shirt. It must be the same smug fair young man with the same face, now without the hard hat. At night inside a dim old Pakistani police station under one tube light, sitting at the wooden counter signing a paper with a gold pen, sunglasses in his shirt pocket, medium shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/faraz-portrait.png",
   "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
   "seed": "3"
