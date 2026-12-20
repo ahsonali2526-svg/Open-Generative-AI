@@ -1,0 +1,11 @@
+[
+ {
+  "id": "s03-watercolor-b",
+  "prompt": "One single continuous shot, no cuts. Watercolor painting animation. The young man walks forward with clear steady steps along the village lane toward the camera, his shawl moving in the breeze, a goat lifts its head, the camera stays still. The whole clip keeps the exact watercolor painting look, soft bleeding washes, visible paper texture. Nobody speaks. Sound: quiet evening village ambience, birds, soft footsteps. No music.",
+  "seconds": "5",
+  "seed": "21",
+  "size": "1536x896",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/styles-assets/stills/img-s03-watercolor-b.jpg",
+  "check": false
+ }
+]
