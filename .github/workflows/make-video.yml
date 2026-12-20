@@ -1,0 +1,85 @@
+name: Make a video
+
+# Runs only when you press "Run workflow" in the Actions tab.
+# Each real run (dry_run off) charges your Muapi.ai balance.
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "What the video should show"
+        required: true
+        type: string
+      model:
+        description: "Model. grok-imagine: about $0.025 per second at 480p ($0.15 for 6 s), $0.05/s at 720p. wan2.2: about $0.30 per 5 s clip"
+        required: true
+        default: grok-imagine-text-to-video
+        type: choice
+        options:
+          - grok-imagine-text-to-video
+          - wan2.2-text-to-video
+      aspect_ratio:
+        description: "Shape. 9:16 for Reels and Shorts, 16:9 for YouTube (wan2.2 takes only these two)"
+        required: true
+        default: "9:16"
+        type: choice
+        options: ["9:16", "16:9", "1:1", "2:3", "3:2"]
+      resolution:
+        description: "480p is cheaper, 720p costs about double"
+        required: true
+        default: 480p
+        type: choice
+        options: [480p, 720p]
+      duration:
+        description: "Seconds, 6 to 30 (grok-imagine only; wan2.2 is always 5 s)"
+        required: true
+        default: "6"
+        type: string
+      max_cost_usd:
+        description: "Stop without charging if the estimate is above this many dollars"
+        required: true
+        default: "1"
+        type: string
+      dry_run:
+        description: "Dry run: check settings and cost only, nothing sent to Muapi, no charge"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: make-video
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/make_video.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Make the video
+        env:
+          MUAPI_API_KEY: ${{ secrets.MUAPI_API_KEY }}
+          PROMPT: ${{ inputs.prompt }}
+          MODEL: ${{ inputs.model }}
+          ASPECT: ${{ inputs.aspect_ratio }}
+          RESOLUTION: ${{ inputs.resolution }}
+          DURATION: ${{ inputs.duration }}
+          MAX_COST_USD: ${{ inputs.max_cost_usd }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python3 -I scripts/make_video.py
+      - name: Save the video for download
+        if: ${{ !inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/*.mp4
+          retention-days: 30
+          if-no-files-found: error
