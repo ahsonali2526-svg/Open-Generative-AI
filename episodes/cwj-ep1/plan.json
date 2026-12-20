@@ -1,0 +1,236 @@
+[
+ {
+  "id": "o01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "o02",
+  "who": "nusrat",
+  "roman": "Haaye! Meri beti ki angoothi chori ho gayi!",
+  "urdu": "ہائے! میری بیٹی کی انگوٹھی چوری ہو گئی!"
+ },
+ {
+  "id": "t01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "t02",
+  "who": "mithu",
+  "roman": "Chor! Chor!",
+  "urdu": "چور! چور!"
+ },
+ {
+  "id": "t03",
+  "who": "pappu",
+  "roman": "Chacha! Kapre wali dukaan mein chori ho gayi!",
+  "urdu": "چاچا! کپڑے والی دکان میں چوری ہو گئی!"
+ },
+ {
+  "id": "t04",
+  "who": "bashir",
+  "roman": "Pehle chai... phir sach.",
+  "urdu": "پہلے چائے... پھر سچ۔"
+ },
+ {
+  "id": "s01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "s02",
+  "who": "nusrat",
+  "roman": "Abhi yahin counter pe rakhi thi, Bashir bhai!",
+  "urdu": "ابھی یہیں کاؤنٹر پہ رکھی تھی، بشیر بھائی!"
+ },
+ {
+  "id": "s03",
+  "who": "karim",
+  "roman": "Meri dukaan mein aaj tak chori nahi hui!",
+  "urdu": "میری دکان میں آج تک چوری نہیں ہوئی!"
+ },
+ {
+  "id": "s04",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "s05",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "s06",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c02",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c03",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c04",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c05",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "c06",
+  "who": "mithu",
+  "roman": "Chhan! Chhan!",
+  "urdu": "چھن! چھن!"
+ },
+ {
+  "id": "g01",
+  "who": "pappu",
+  "roman": "Bakri ne kha li! Pakro isay!",
+  "urdu": "بکری نے کھا لی! پکڑو اسے!"
+ },
+ {
+  "id": "g02",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "g03",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "g04",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "g05",
+  "who": "pappu",
+  "roman": "Yeh toh toffee ka kaghaz hai!",
+  "urdu": "یہ تو ٹافی کا کاغذ ہے!"
+ },
+ {
+  "id": "r01",
+  "who": "nusrat",
+  "roman": "Rukhsana! Tumhara bag khula kyun hai?",
+  "urdu": "رخسانہ! تمہارا بیگ کھلا کیوں ہے؟"
+ },
+ {
+  "id": "r02",
+  "who": "rukhsana",
+  "roman": "Main shareef aurat hoon! Lo, dekh lo!",
+  "urdu": "میں شریف عورت ہوں! لو، دیکھ لو!"
+ },
+ {
+  "id": "r03",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "r04",
+  "who": "pappu",
+  "roman": "Is mein toh poora bazaar hai!",
+  "urdu": "اس میں تو پورا بازار ہے!"
+ },
+ {
+  "id": "p01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "v01",
+  "who": "bashir",
+  "roman": "Bilal beta, chai piyo, aur ek chhalaang lagao.",
+  "urdu": "بلال بیٹا، چائے پیو، اور ایک چھلانگ لگاؤ۔"
+ },
+ {
+  "id": "v02",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "v03",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "v04",
+  "who": "bilal",
+  "roman": "Yeh... yeh mere paas kaise aayi?",
+  "urdu": "یہ... یہ میرے پاس کیسے آئی؟"
+ },
+ {
+  "id": "v05",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "v06",
+  "who": "bashir",
+  "roman": "Har chamakti cheez chor nahi hoti.",
+  "urdu": "ہر چمکتی چیز چور نہیں ہوتی۔"
+ },
+ {
+  "id": "v07",
+  "who": "nusrat",
+  "roman": "Jeetay raho, beta!",
+  "urdu": "جیتے رہو بیٹا!"
+ },
+ {
+  "id": "x01",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "x02",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ },
+ {
+  "id": "x03",
+  "who": "mithu",
+  "roman": "Saaya! Saaya!",
+  "urdu": "سایہ! سایہ!"
+ },
+ {
+  "id": "x04",
+  "who": null,
+  "roman": "",
+  "urdu": ""
+ }
+]
