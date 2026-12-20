@@ -66,7 +66,7 @@
   "id": "s02",
   "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. No subtitles, no captions, no text or letters on screen. She sobs and points at the empty velvet tray on the counter. Speaking clearly in Urdu in a loud, tearful, dramatic Pakistani auntie's voice, the line is: \"Abhi yahin counter pe rakhi thi, Bashir bhai!\" Natural lip movement matching the words. Sound: sniffling. No music.",
   "seconds": "6",
-  "seed": "11",
+  "seed": "23",
   "size": "1024x1536",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s02.jpg",
   "check": true
@@ -201,7 +201,7 @@
   "id": "g05",
   "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. No subtitles, no captions, no text or letters on screen. He holds up the gold wrapper and looks at it, disappointed. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Yeh toh toffee ka kaghaz hai!\" Natural lip movement matching the words. Sound: a sad trombone feeling, crowd murmurs. No music.",
   "seconds": "5",
-  "seed": "11",
+  "seed": "23",
   "size": "1024x1536",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g05.jpg",
   "check": true
@@ -300,7 +300,7 @@
   "id": "v06",
   "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. No subtitles, no captions, no text or letters on screen. He wags his finger and smiles, wise and amused. Speaking clearly in Urdu in a deep, warm, amused Pakistani uncle's voice, the line is: \"Har chamakti cheez chor nahi hoti.\" Natural lip movement matching the words. Sound: quiet. No music.",
   "seconds": "5",
-  "seed": "11",
+  "seed": "23",
   "size": "1024x1536",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v06.jpg",
   "check": true

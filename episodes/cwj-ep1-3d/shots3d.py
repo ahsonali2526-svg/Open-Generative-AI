@@ -75,7 +75,7 @@ for sid, ref, scene, action, who, roman, urdu, secs, sound in S:
                        "spaces": "black-forest-labs/FLUX.1-Kontext-Dev", "seed": "8" if sid == "s02" else "5"})
     speech = (f'Speaking clearly in Urdu {VOICE[who]}, the line is: "{roman}" Natural lip movement matching the words.' if who else "Nobody speaks.")
     shots.append({"id": sid, "prompt": f"{CLIPSTYLE} {action} {speech} Sound: {sound}. No music.",
-                  "seconds": str(secs + (1 if who else 0)), "seed": "11", "size": "1024x1536",
+                  "seconds": str(secs + (1 if who else 0)), "seed": {"g05": "23", "s02": "23", "v06": "23"}.get(sid, "11"), "size": "1024x1536",
                   "image": f"{RAW}/frames3d/{fid}.jpg", "check": bool(who)})
     plan.append({"id": sid, "who": who, "roman": roman, "urdu": urdu})
 os.makedirs(REPO, exist_ok=True)
