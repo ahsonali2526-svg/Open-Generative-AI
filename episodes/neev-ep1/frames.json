@@ -1,0 +1,366 @@
+[
+ {
+  "id": "f-c-building",
+  "prompt": "Night, heavy monsoon rain, a wide shot of a half-built nine-storey concrete building frame in a Pakistani city with broken bamboo scaffolding, wet concrete, a lightning flash in the clouds, a few dim street lights, cold blue moonlight Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-plumb",
+  "prompt": "Night, heavy rain, extreme close-up of a small worn brass plumb bob hanging on a thin string from a snapped wooden plank of bamboo scaffolding, raindrops on the brass, blurred unfinished concrete building behind, cold blue light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-footing",
+  "prompt": "Night, heavy rain, low angle close-up of rough concrete foundation footings and rusty steel bars at the base of an unfinished building, rain splashing in puddles, cold blue light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-station-ext",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, heavy rain, a wide shot of a small old police station building in a Pakistani town with a single tube light over the door, the soaked young man walking towards the door from the street, his back half to camera Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-station-int",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, a wide shot inside a dim old Pakistani police station: a scratched wooden counter with registers, one tube light, a heavy-set constable behind the counter, other constables in the background, the soaked young man stands at the counter, water dripping from him Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-station",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Now soaked by rain, inside a dim old police station at night under one tube light, close-up of his face, wet hair stuck to his forehead, holding a folded torn cement-bag paper to his chest, looking at someone off camera, trying to speak Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-havaldar",
+  "prompt": "Keep this exact same police head constable, same face, same thick black mustache, same black police uniform shirt. Sitting behind the scratched wooden counter of the dim police station at night, medium close-up, laughing mockingly, single tube light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/havaldar-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-laugh",
+  "prompt": "Night, inside a dim old Pakistani police station, medium shot of two constables in black uniforms sitting on a bench by a peeling green wall, laughing, a ceiling fan, one tube light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-c-hand",
+  "prompt": "Night, extreme close-up of a young man's wet trembling hand clutching a folded torn paper from a cement bag and a small brass plumb bob on a string, water dripping, dim tube light, sky-blue sleeve Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-village",
+  "prompt": "Golden morning, a wide establishing shot of a small village near Tando Jam in Sindh, Pakistan: mud-brick houses, a dusty lane, a buffalo, smoke from a clay stove, palm and neem trees, soft haze Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-father-wall",
+  "prompt": "Keep this exact same old man, same face, same white beard, same white cotton cap and off-white shalwar kameez. Medium shot in warm golden morning light beside a half-built brick wall of a village house, holding up a small brass plumb bob on a string next to the wall, explaining something kindly to someone off camera on the left Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/father-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-string",
+  "prompt": "Golden morning, extreme close-up of a small brass plumb bob on a thin string hanging still beside a half-built red brick wall, the string just touching the bricks, dust in the light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-wall",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Close-up in warm golden morning light at a half-built brick wall of a village house, looking at the wall with sharp, careful eyes Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-veranda",
+  "prompt": "Keep this exact same woman, same face, same maroon and mustard dupatta over her head, same mustard shalwar kameez. Golden morning, a wide shot of the shaded veranda of a mud-brick house: the woman sits at an old black hand sewing machine, a wooden charpai, clay pots, a goat in the yard Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-amma.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-sughra",
+  "prompt": "Keep this exact same girl, same face, same long black braid, same light blue school kameez and white dupatta. Sitting on a charpai on the veranda of a mud-brick village house in golden morning light, holding an open school book, medium shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-sughra.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-amma",
+  "prompt": "Keep this exact same woman, same face, same maroon and mustard dupatta over her head, same mustard shalwar kameez. Sitting at an old black hand sewing machine on the veranda of a mud-brick village house in golden morning light, medium close-up, looking up from her sewing Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-amma.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-munshi",
+  "prompt": "Keep this exact same old man, same face, same round wire spectacles and embroidered Sindhi cap, same brown shalwar kameez. Standing beside tall stacks of red bricks in a village brick yard in golden morning light, counting with a pencil and a small notebook, medium shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-munshi.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-boys",
+  "prompt": "Golden morning, a medium wide shot of four village teenage boys in dusty shalwar kameez sitting on a low mud wall in Sindh, pointing and laughing at someone off camera Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-walk",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Golden morning, walking alone down a dusty village lane between mud-brick houses, head down, medium shot from the front, soft dust in the air Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-v-bundle",
+  "prompt": "Golden morning, close-up of an old mason's weathered hands tying a white cloth bundle around his tools: a steel trowel, a wooden float, a spirit level and a brass plumb bob, on a charpai Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-father-home",
+  "prompt": "Keep this exact same old man, same face, same white beard, same white cotton cap and off-white shalwar kameez. Medium shot in the courtyard of a mud-brick village house in golden morning light, holding a white cloth bundle of mason's tools, talking to someone off camera on the right Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/father-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-site",
+  "prompt": "Harsh afternoon sun, a wide establishing shot of a busy construction site in Hyderabad, Sindh: a tall nine-storey concrete frame with bamboo scaffolding, workers, a cement mixer, a big blue banner on the frame, dust in the air Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-workers",
+  "prompt": "Harsh afternoon sun, medium shot of Pakistani labourers carrying grey cement bags on their shoulders past a turning cement mixer at a busy construction site, dust, sweat Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-site",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Harsh afternoon sun at a busy construction site, medium close-up, cement dust on his shawl, standing next to a raw concrete column, looking at it closely with worry Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-crack",
+  "prompt": "Harsh daylight, extreme close-up of a young man's palm slowly sliding along a raw grey concrete column at a construction site, a thin hairline crack in the concrete Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-rafique-site",
+  "prompt": "Keep this exact same man, same face, same short beard, same brown shalwar kameez and grey shawl. Now in harsh afternoon sun at a busy construction site, wearing a yellow hard hat, no shawl, medium close-up, shouting angrily at someone off camera, pointing Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/rafique-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-father-column",
+  "prompt": "Keep this exact same old man, same face, same white beard, same white cotton cap and off-white shalwar kameez. Now at a busy construction site in harsh afternoon sun, cement dust on his clothes, medium close-up, standing beside a raw concrete column and holding a brass plumb bob on a string against it, frowning with worry Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/father-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-gap",
+  "prompt": "Harsh daylight, extreme close-up at the base of a raw concrete column at a construction site, a brass plumb bob hanging on a string a hand's width away from the leaning column Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-cruiser",
+  "prompt": "Keep this exact same young man, same face, same neat styled hair, same crisp white shirt. Harsh afternoon sun, a wide shot at a busy construction site: he steps out of a shiny white Toyota Land Cruiser in a crisp white shirt, designer sunglasses and a white hard hat, dust swirling, labourers watching Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/faraz-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-faraz",
+  "prompt": "Keep this exact same young man, same face, same neat styled hair, same crisp white shirt. Medium close-up at a busy construction site in harsh afternoon sun, designer sunglasses pushed up on his head, white hard hat, smirking at someone off camera Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/faraz-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-s-write",
+  "prompt": "Harsh daylight, close-up of an old mason's hands writing numbers with a flat carpenter's pencil on the back of a torn grey cement bag paper, on a pile of bricks Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-scaffold",
+  "prompt": "Dusk with a deep orange sky, a wide low-angle shot of labourers working on bamboo scaffolding at the third floor of a tall unfinished concrete building in Hyderabad, silhouettes, dust Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-dusk",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Medium close-up at a construction site at dusk under a deep orange sky, a grey cement bag on his shoulder, looking up at the building Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-site.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-plank",
+  "prompt": "Dusk, orange sky, extreme close-up of an old wooden plank on bamboo scaffolding cracking and splitting, splinters and dust flying Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-swing",
+  "prompt": "Dusk, deep orange sky, a low angle shot of a broken wooden plank swinging empty from bamboo scaffolding on the third floor of an unfinished concrete building, dust falling Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-bob",
+  "prompt": "Dusk, orange light, ground-level extreme close-up of a small brass plumb bob lying in grey dust and sand next to a young man's worn sandals, dust settling Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-corridor",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, a long corridor of an old Pakistani government hospital with flickering greenish tube lights and peeling walls, running down the corridor towards the camera in panic, wide shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-father-bed",
+  "prompt": "Keep this exact same old man, same face, same white beard, same white cotton cap and off-white shalwar kameez. Now lying weak in a bed in an old Pakistani government hospital ward at night, no cap, a bandage on his forehead, an oxygen tube, dim greenish light, close-up, looking at someone beside him Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/father-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-bed",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, sitting beside a hospital bed in an old government hospital ward under dim greenish light, close-up, holding an old man's hand, eyes full of tears Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-monitor",
+  "prompt": "Night, close-up of an old heart monitor beside a hospital bed showing a flat green line, dim greenish light Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-d-bench",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, sitting alone on a metal bench in an empty old hospital corridor under a flickering greenish tube light, holding a small brass plumb bob in his hands, staring down, wide shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-t-lane",
+  "prompt": "Daylight, a wide shot of a shiny white Toyota Land Cruiser driving slowly down a dusty lane between mud-brick houses in a Sindh village, children watching Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-seth",
+  "prompt": "Keep this exact same man, same face, same grey mustache and swept-back grey hair, same white shalwar kameez, charcoal grey waistcoat and gold watch. Standing in the wooden doorway of a poor mud-brick village house in soft daylight, medium close-up, holding a white envelope out to someone off camera, a polite cold smile Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-seth.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-amma-door",
+  "prompt": "Keep this exact same woman, same face, same maroon and mustard dupatta over her head, same mustard shalwar kameez. Now wearing a white dupatta of mourning, standing in the wooden doorway of her mud-brick house in soft daylight, close-up, eyes red from crying, looking down at something offered to her Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://github.com/ahsonali2526-svg/Open-Generative-AI/releases/download/neev-ep1/ref-amma.webp",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-home",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Now in soft daylight in the courtyard of a mud-brick village house, wearing a white shalwar kameez of mourning with the grey shawl, close-up, eyes red, jaw tight, looking at someone off camera Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-faraz-station",
+  "prompt": "Keep this exact same young man, same face, same neat styled hair, same crisp white shirt. Now at night inside a dim old Pakistani police station under one tube light, sitting at the wooden counter signing a paper with a gold pen, sunglasses in his shirt pocket, medium shot Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/faraz-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-p-paper",
+  "prompt": "Night, heavy rain, extreme close-up of a young man pushing a folded, rain-wet cement-bag paper inside his sky-blue kameez to keep it dry, water dripping Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-rafique-shed",
+  "prompt": "Keep this exact same man, same face, same short beard, same brown shalwar kameez and grey shawl. Night, heavy rain, under a tin shed outside a police station, close-up, whispering urgently, glancing over his shoulder, car headlights glowing behind him Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/rafique-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-f-shed-wide",
+  "prompt": "Keep this exact same man, same face, same short beard, same brown shalwar kameez and grey shawl. Night, heavy rain, a wide shot of a rusty tin shed beside a small police station, a frightened man in a grey shawl stepping out of the darkness, a single bulb Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/rafique-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-ilyas-rain",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Now soaked in heavy rain at night under a tin shed outside a police station, close-up, eyes wide in shock, water running down his face, car headlights on him Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ },
+ {
+  "id": "f-f-headlights",
+  "prompt": "Night, heavy rain, bright car headlights sweep across an empty rusty tin shed beside a small police station, rain streaks in the beams Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "spaces": "black-forest-labs/FLUX.1-schnell",
+  "size": "1536x864",
+  "seed": "3"
+ },
+ {
+  "id": "f-f-alone",
+  "prompt": "Keep this exact same young man, same face, same short untidy black hair and thin mustache, same faded sky-blue shalwar kameez and grey woollen shawl. Night, heavy rain, a wide shot of him standing all alone in a flooded street outside a small police station, a single street light, rain pouring, holding the brass plumb bob Cinematic film still from a Pakistani TV drama, shot on a cinema camera, natural skin texture, photorealistic, widescreen 16:9 composition, no text.",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/refs/ilyas-portrait.png",
+  "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
+  "seed": "3"
+ }
+]
