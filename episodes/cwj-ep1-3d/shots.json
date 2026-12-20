@@ -1,0 +1,353 @@
+[
+ {
+  "id": "o01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She opens the small red velvet box, sees it is empty, her eyes go wide and she gasps. Nobody speaks. Sound: a sharp gasp, bazaar murmur. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-o01.jpg",
+  "check": false
+ },
+ {
+  "id": "o02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She cries out loudly to the whole bazaar, shoppers turn their heads. Speaking clearly in Urdu in a loud, tearful, dramatic Pakistani auntie's voice, the line is: \"Haaye! Meri beti ki angoothi chori ho gayi!\" Natural lip movement matching the words. Sound: busy bazaar crowd. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-o02.jpg",
+  "check": true
+ },
+ {
+  "id": "t01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He pours tea in a long, steady golden arc from high up into the small glass without spilling a drop, calm and smiling. Nobody speaks. Sound: tea pouring, gentle bazaar ambience. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-t01.jpg",
+  "check": false
+ },
+ {
+  "id": "t02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The parrot flaps its wings and squawks. Speaking clearly in Urdu in a squeaky, squawking cartoon parrot voice, the line is: \"Chor! Chor!\" Natural lip movement matching the words. Sound: wings flapping. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-t02.jpg",
+  "check": true
+ },
+ {
+  "id": "t03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The boy, out of breath, points back down the lane and shouts urgently. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Chacha! Kapre wali dukaan mein chori ho gayi!\" Natural lip movement matching the words. Sound: bicycle bell, cups rattling. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-t03.jpg",
+  "check": true
+ },
+ {
+  "id": "t04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He takes a slow sip of tea, lowers the glass and speaks calmly with a small smile. Speaking clearly in Urdu in a deep, warm, amused Pakistani uncle's voice, the line is: \"Pehle chai... phir sach.\" Natural lip movement matching the words. Sound: quiet bazaar. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-t04.jpg",
+  "check": true
+ },
+ {
+  "id": "s01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The tea seller and the boy walk into the shop, the camera slowly pushes in, people step aside. Nobody speaks. Sound: shop bell, murmuring crowd. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s01.jpg",
+  "check": false
+ },
+ {
+  "id": "s02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She sobs and points at the empty velvet tray on the counter. Speaking clearly in Urdu in a loud, tearful, dramatic Pakistani auntie's voice, the line is: \"Abhi yahin counter pe rakhi thi, Bashir bhai!\" Natural lip movement matching the words. Sound: sniffling. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s02.jpg",
+  "check": true
+ },
+ {
+  "id": "s03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He nervously wipes the sweat off his forehead and protests. Speaking clearly in Urdu in a nervous, breathless middle-aged Pakistani man's voice, the line is: \"Meri dukaan mein aaj tak chori nahi hui!\" Natural lip movement matching the words. Sound: fan whirring. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s03.jpg",
+  "check": true
+ },
+ {
+  "id": "s04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She hugs her big handbag tighter and glances left and right. Nobody speaks. Sound: a nervous hum. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s04.jpg",
+  "check": false
+ },
+ {
+  "id": "s05",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He carefully places a pile of folded dupattas on the shelf and looks back shyly. Nobody speaks. Sound: cloth rustling. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s05.jpg",
+  "check": false
+ },
+ {
+  "id": "s06",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The goat chews happily on the pink cloth and blinks innocently. Nobody speaks. Sound: a goat bleats. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-s06.jpg",
+  "check": false
+ },
+ {
+  "id": "c01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. His eyes narrow slowly and look from side to side, thinking. Nobody speaks. Sound: a low mysterious hum. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c01.jpg",
+  "check": false
+ },
+ {
+  "id": "c02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Slow push in on the torn pink cloth, a thread moves in a light breeze. Nobody speaks. Sound: quiet. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c02.jpg",
+  "check": false
+ },
+ {
+  "id": "c03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Slow push in on the open handbag. Nobody speaks. Sound: quiet. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c03.jpg",
+  "check": false
+ },
+ {
+  "id": "c04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The goat chews and a small gold glint sparkles in its mouth. Nobody speaks. Sound: chewing. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c04.jpg",
+  "check": false
+ },
+ {
+  "id": "c05",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He walks past the camera carrying the cloth; with every step there is a tiny metallic jingle. Nobody speaks. Sound: with each footstep a tiny metallic jingle, chhan, chhan. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c05.jpg",
+  "check": false
+ },
+ {
+  "id": "c06",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The parrot bobs its head and squawks, copying a jingling sound. Speaking clearly in Urdu in a squeaky, squawking cartoon parrot voice, the line is: \"Chhan! Chhan!\" Natural lip movement matching the words. Sound: quiet shop. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-c06.jpg",
+  "check": true
+ },
+ {
+  "id": "g01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He points across the shop and shouts excitedly. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Bakri ne kha li! Pakro isay!\" Natural lip movement matching the words. Sound: crowd gasps. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g01.jpg",
+  "check": true
+ },
+ {
+  "id": "g02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The goat dashes through the shop, colourful cloth unrolls everywhere, people stumble after it. Fast comedic action. Nobody speaks. Sound: chaos, running feet, a goat bleating, crowd shouting. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g02.jpg",
+  "check": false
+ },
+ {
+  "id": "g03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He spins, gets wrapped in the pink cloth and falls on his bottom. Slapstick comedy. Nobody speaks. Sound: a comic thud, crowd laughing. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g03.jpg",
+  "check": false
+ },
+ {
+  "id": "g04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The goat coughs and spits out a shiny gold toffee wrapper that flutters down. Nobody speaks. Sound: a goat cough, the crowd groans: oh hooo. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g04.jpg",
+  "check": false
+ },
+ {
+  "id": "g05",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He holds up the gold wrapper and looks at it, disappointed. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Yeh toh toffee ka kaghaz hai!\" Natural lip movement matching the words. Sound: a sad trombone feeling, crowd murmurs. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-g05.jpg",
+  "check": true
+ },
+ {
+  "id": "r01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She turns sharply and points, accusing. Speaking clearly in Urdu in a loud, tearful, dramatic Pakistani auntie's voice, the line is: \"Rukhsana! Tumhara bag khula kyun hai?\" Natural lip movement matching the words. Sound: crowd gasps. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-r01.jpg",
+  "check": true
+ },
+ {
+  "id": "r02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She lifts her bag high, deeply offended, and starts tipping it over. Speaking clearly in Urdu in a shrill, offended, dramatic Pakistani auntie's voice, the line is: \"Main shareef aurat hoon! Lo, dekh lo!\" Natural lip movement matching the words. Sound: crowd murmurs. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-r02.jpg",
+  "check": true
+ },
+ {
+  "id": "r03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Things keep tumbling onto the counter, and last of all a whole cabbage rolls out and wobbles. Nobody speaks. Sound: things clattering, a heavy thump, the crowd laughs. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-r03.jpg",
+  "check": false
+ },
+ {
+  "id": "r04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He scratches his head, amazed, and says it. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Is mein toh poora bazaar hai!\" Natural lip movement matching the words. Sound: crowd laughs. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-r04.jpg",
+  "check": true
+ },
+ {
+  "id": "p01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Everything stops; his eyes slowly turn toward the camera and his moustache lifts in a sly smile. Nobody speaks. Sound: a low dramatic drone. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-p01.jpg",
+  "check": false
+ },
+ {
+  "id": "v01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He hands the glass of tea to the boy with a friendly smile and speaks. Speaking clearly in Urdu in a deep, warm, amused Pakistani uncle's voice, the line is: \"Bilal beta, chai piyo, aur ek chhalaang lagao.\" Natural lip movement matching the words. Sound: quiet. No music.",
+  "seconds": "6",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v01.jpg",
+  "check": true
+ },
+ {
+  "id": "v02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He jumps up in the air, and a small gold ring drops out of his rolled-up shalwar cuff. Nobody speaks. Sound: a jump, then a tiny metallic clink. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v02.jpg",
+  "check": false
+ },
+ {
+  "id": "v03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The gold ring spins on the floor, wobbles and settles, sparkling. Nobody speaks. Sound: a ring spinning and clinking on wood. No music.",
+  "seconds": "3",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v03.jpg",
+  "check": false
+ },
+ {
+  "id": "v04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He grabs his head in shock and stammers. Speaking clearly in Urdu in a shaky, shy teenage Pakistani boy's voice, the line is: \"Yeh... yeh mere paas kaise aayi?\" Natural lip movement matching the words. Sound: crowd gasps. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v04.jpg",
+  "check": true
+ },
+ {
+  "id": "v05",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He bends to pick up the cloth; above him the gold ring rolls off the counter and drops into his rolled-up cuff without him noticing. Nobody speaks. Sound: soft rewind whoosh, a tiny clink. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v05.jpg",
+  "check": false
+ },
+ {
+  "id": "v06",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. He wags his finger and smiles, wise and amused. Speaking clearly in Urdu in a deep, warm, amused Pakistani uncle's voice, the line is: \"Har chamakti cheez chor nahi hoti.\" Natural lip movement matching the words. Sound: quiet. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v06.jpg",
+  "check": true
+ },
+ {
+  "id": "v07",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. She hugs the boy warmly and presses the sweet box into his hands, blessing him. Speaking clearly in Urdu in a loud, tearful, dramatic Pakistani auntie's voice, the line is: \"Jeetay raho, beta!\" Natural lip movement matching the words. Sound: crowd laughs and claps. No music.",
+  "seconds": "5",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-v07.jpg",
+  "check": true
+ },
+ {
+  "id": "x01",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Both lean closer, staring at the peacock feather; the evening light dims. Nobody speaks. Sound: wind, a distant dog barks. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-x01.jpg",
+  "check": false
+ },
+ {
+  "id": "x02",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. Slow push in on the kettle and the feather while the shadow slides across. Nobody speaks. Sound: a low ominous drone. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-x02.jpg",
+  "check": false
+ },
+ {
+  "id": "x03",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The parrot puffs up in fright and squawks. Speaking clearly in Urdu in a squeaky, squawking cartoon parrot voice, the line is: \"Saaya! Saaya!\" Natural lip movement matching the words. Sound: wind. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-x03.jpg",
+  "check": true
+ },
+ {
+  "id": "x04",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. His glass tips and the tea spills as he turns toward the shadow on the wall. Nobody speaks. Sound: a glass clinks, a gust of wind. No music.",
+  "seconds": "4",
+  "seed": "11",
+  "size": "1024x1536",
+  "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/frames3d/f-x04.jpg",
+  "check": false
+ }
+]
