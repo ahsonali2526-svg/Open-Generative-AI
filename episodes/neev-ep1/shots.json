@@ -3,7 +3,7 @@
   "id": "c01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow crane down from the stormy sky to the dark unfinished concrete building, rain pouring, a lightning flash. Nobody speaks. Sound: Heavy rain and rolling thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
-  "seed": "5",
+  "seed": "15",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-building.jpg",
   "check": false
@@ -30,7 +30,7 @@
   "id": "c04",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. The soaked young man walks slowly towards the police station door, the tube light flickers. Nobody speaks. Sound: Rain, distant thunder. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "5",
+  "seed": "15",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-station-ext.jpg",
   "check": false
@@ -57,7 +57,7 @@
   "id": "c07",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. He leans back and laughs at the young man off camera. He says in Urdu, clearly, in a loud, rough, mocking man's voice: \"Abe pehle bolna to seekh le!\" Sound: Rain on the roof. No music. Natural lip movement matching the words. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "88",
+  "seed": "188",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-havaldar.jpg",
   "check": true
@@ -75,7 +75,7 @@
   "id": "c09",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. His trembling hand squeezes the folded paper tighter, water drips from his fingers. Nobody speaks. Sound: Rain. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "5",
-  "seed": "5",
+  "seed": "15",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-c-hand.jpg",
   "check": false
@@ -93,7 +93,7 @@
   "id": "v01",
   "prompt": "One single continuous shot with no cuts, the camera stays on the same people. Slow pan across the village in the golden morning haze, smoke rising, a buffalo walks past. Nobody speaks. Sound: Birds, a rooster, a distant cow. No music. Photorealistic, cinematic, natural motion.",
   "seconds": "6",
-  "seed": "5",
+  "seed": "15",
   "size": "1536x896",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/neev-ep1-assets/frames/f-v-village.jpg",
   "check": false
