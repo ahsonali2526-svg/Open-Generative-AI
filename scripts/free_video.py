@@ -70,6 +70,10 @@ def value_for(p):
     default = p.get("parameter_default")
     if "prompt" in w and "negative" not in w and "enhance" not in w:
         return PROMPT
+    if "negative" in w and comp not in ("image", "video", "audio", "file"):
+        # keep the Space's own negative prompt and add burned-in captions to it
+        extra = "subtitles, captions, on-screen text, letters, words, watermark"
+        return f"{default}, {extra}" if has_default and default else extra
     if IMAGE_PATH and not USED_IMAGE[0] and (comp in ("image", "file") or "image" in w) and "prompt" not in w:
         USED_IMAGE[0] = True
         return handle_file(IMAGE_PATH)
