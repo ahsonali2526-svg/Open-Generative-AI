@@ -4,7 +4,8 @@ Runs on GitHub's computers from the "Free video" workflow. No key, no account, n
 Free Spaces give anonymous visitors only a small amount of GPU time, so a run can be refused
 with a "quota" message. Then try again later or try another Space.
 
-Settings come from environment variables: PROMPT, SECONDS, SEED, SPACES (comma list, tried in order).
+Settings come from environment variables: PROMPT, SECONDS, SEED, SPACES (comma list, tried in order),
+and SIZE (optional, e.g. 864x1536 for a vertical video).
 The video is saved to out/.
 """
 import json
@@ -19,6 +20,8 @@ PROMPT = os.environ.get("PROMPT", "").strip()
 SECONDS = float(os.environ.get("SECONDS", "3") or 3)
 SEED = int(os.environ.get("SEED", "-1") or -1)
 SPACES = [s.strip() for s in os.environ.get("SPACES", "Lightricks/LTX-2-3").split(",") if s.strip()]
+SIZE = os.environ.get("SIZE", "").lower().replace(" ", "")
+WIDTH, HEIGHT = (int(x) for x in SIZE.split("x")) if "x" in SIZE else (None, None)
 OUT_DIR = "out"
 SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
 
@@ -65,6 +68,10 @@ def value_for(p):
         return SEED < 0
     if "seed" in w and SEED >= 0:
         return SEED
+    if WIDTH and ("width" in w):
+        return WIDTH
+    if HEIGHT and ("height" in w):
+        return HEIGHT
     if "duration" in w or "second" in w:
         return SECONDS
     if "enhance" in w:

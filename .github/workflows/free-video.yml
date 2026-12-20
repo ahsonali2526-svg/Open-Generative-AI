@@ -20,6 +20,11 @@ on:
         required: true
         default: "-1"
         type: string
+      size:
+        description: "Width x height in pixels, e.g. 864x1536 for vertical 9:16. Blank = the Space's default"
+        required: false
+        default: ""
+        type: string
       spaces:
         description: "Free Spaces to try, in order"
         required: true
@@ -53,6 +58,7 @@ jobs:
           SECONDS: ${{ inputs.seconds }}
           SEED: ${{ inputs.seed }}
           SPACES: ${{ inputs.spaces }}
+          SIZE: ${{ inputs.size }}
         run: python3 -I scripts/free_video.py
       - name: Attach the video to the "Free videos" release
         env:
