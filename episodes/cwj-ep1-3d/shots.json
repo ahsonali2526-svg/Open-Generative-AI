@@ -37,7 +37,7 @@
  },
  {
   "id": "t03",
-  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The boy, out of breath, points back down the lane and shouts urgently. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Chacha! Kapre wali dukaan mein chori ho gayi!\" Natural lip movement matching the words. Sound: bicycle bell, cups rattling. No music.",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The boy stays at the front of the tea stall, out of breath, waving one arm, and shouts urgently. The camera stays on him the whole time. Speaking clearly in Urdu in an excited, high-pitched 11-year-old Pakistani boy's voice, the line is: \"Chacha! Kapre wali dukaan mein chori ho gayi!\" Natural lip movement matching the words. Sound: bicycle bell, cups rattling. No music.",
   "seconds": "6",
   "seed": "11",
   "size": "1024x1536",
@@ -55,7 +55,7 @@
  },
  {
   "id": "s01",
-  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The tea seller and the boy walk into the shop, the camera slowly pushes in, people step aside. Nobody speaks. Sound: shop bell, murmuring crowd. No music.",
+  "prompt": "One single continuous shot, no cuts. 3D animated feature film animation; the whole clip keeps the exact 3D animated feature film look, stylized rounded characters, smooth skin, soft global illumination, cinematic lighting. The tea seller and the boy step forward inside the shop, looking around curiously. The camera stays inside the shop on these two the whole time. Nobody speaks. Sound: shop bell, murmuring crowd. No music.",
   "seconds": "4",
   "seed": "11",
   "size": "1024x1536",
