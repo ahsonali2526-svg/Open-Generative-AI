@@ -57,7 +57,7 @@
  },
  {
   "id": "f-s03",
-  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Comic book illustration with bold black ink outlines, hard cel shading, halftone dot texture, punchy saturated colors. Medium shot, the chubby shopkeeper behind the counter wiping sweat off his bald head with a handkerchief, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
+  "prompt": "Keep this exact same character, same face, same hair, same clothes and colours. Comic book illustration with bold black ink outlines, hard cel shading, halftone dot texture, punchy saturated colors. Medium shot, the chubby shopkeeper behind the counter wiping sweat off his forehead with a handkerchief, inside a small colourful cloth shop in an old Pakistani bazaar, shelves of bright fabric bolts, hanging dupattas, a long wooden counter. Tall vertical 9:16 composition, main subject in the middle of the frame. Absolutely no text, no words, no lettering, no speech bubbles.",
   "image": "https://raw.githubusercontent.com/ahsonali2526-svg/Open-Generative-AI/cwj-ep1-assets/refs/karim.png",
   "spaces": "black-forest-labs/FLUX.1-Kontext-Dev",
   "seed": "5"
