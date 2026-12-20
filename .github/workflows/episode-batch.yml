@@ -1,0 +1,131 @@
+name: Episode batch
+
+# Makes many free clips or pictures at once for an episode, from a list kept in the repo
+# (episodes/<name>/*.json). Each item runs on its own GitHub computer, a few at a time,
+# through the same free Hugging Face Spaces as the "Free video" workflow.
+# Items marked "check": true also get their speech written down by Whisper (Urdu),
+# so wrong dialogue can be spotted and remade. Results go to a release named after the episode.
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: "Path of the list in the repo, e.g. episodes/neev-ep1/shots.json"
+        required: true
+        type: string
+      ids:
+        description: "Comma list of item ids to make, or all"
+        required: true
+        default: "all"
+        type: string
+      parallel:
+        description: "How many to make at the same time"
+        required: true
+        default: "5"
+        type: string
+      release:
+        description: "Release tag to attach results to"
+        required: true
+        default: "neev-ep1"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: episodes
+      - id: plan
+        env:
+          MANIFEST: ${{ inputs.manifest }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 -I - <<'PY'
+          import json, os
+          items = json.load(open(os.environ["MANIFEST"], encoding="utf-8"))
+          ids = [s.strip() for s in os.environ["IDS"].split(",") if s.strip()]
+          if ids and ids != ["all"]:
+              items = [i for i in items if i["id"] in ids]
+          if not items:
+              raise SystemExit("No items match.")
+          keep = ("id", "prompt", "seconds", "seed", "size", "image", "spaces", "check")
+          items = [{k: str(i.get(k, "")) for k in keep} for i in items]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(items, ensure_ascii=False) + "\n")
+          print(len(items), "items")
+          PY
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release }}
+        run: |
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create "$TAG" -R "$GITHUB_REPOSITORY" --title "$TAG" --notes "Clips and pictures made by the Episode batch workflow." --latest=false
+
+  make:
+    needs: plan
+    name: ${{ matrix.item.id }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(inputs.parallel) }}
+      matrix:
+        item: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts/free_video.py
+            scripts/check_speech.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q gradio_client
+      - name: Make it
+        id: make
+        env:
+          PROMPT: ${{ matrix.item.prompt }}
+          CLIP_SECONDS: ${{ matrix.item.seconds || '5' }}
+          SEED: ${{ matrix.item.seed || '-1' }}
+          SPACES: ${{ matrix.item.spaces || 'Lightricks/LTX-2-3' }}
+          SIZE: ${{ matrix.item.size }}
+          IMAGE: ${{ matrix.item.image }}
+          ITEM: ${{ matrix.item.id }}
+        run: |
+          for attempt in 1 2 3; do
+            rm -rf out
+            if env SECONDS="$CLIP_SECONDS" python3 -I scripts/free_video.py > log.txt 2>&1; then cat log.txt; break; fi
+            cat log.txt
+            if grep -qi quota log.txt; then echo "Quota used up on this computer."; exit 1; fi
+            [ "$attempt" = 3 ] && exit 1
+            sleep 30
+          done
+          f=$(ls out/* | head -1)
+          ext="${f##*.}"
+          mv "$f" "out/$ITEM.$ext"
+          echo "file=out/$ITEM.$ext" >> "$GITHUB_OUTPUT"
+      - name: Cache Whisper
+        if: matrix.item.check == 'True' || matrix.item.check == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-large-v3
+      - name: Write down the speech
+        if: matrix.item.check == 'True' || matrix.item.check == 'true'
+        env:
+          FILE: ${{ steps.make.outputs.file }}
+        run: |
+          pip install -q faster-whisper
+          python3 -I scripts/check_speech.py
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.release }}
+        run: |
+          for f in out/*; do gh release upload "$TAG" "$f" --clobber -R "$GITHUB_REPOSITORY"; done
